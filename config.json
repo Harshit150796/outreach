@@ -23,8 +23,43 @@
  ],
  "book_call_url": "https://calendly.com/connect-coupondonation/-",
  "web_confirmed_only": true,
- "paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers; cold outreach moves to a separate domain",
+ "paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: cold email no longer goes through Resend or outreach.coupondonation.com; church outreach moves to real people's Zoho mailboxes on team.coupondonation.com (team.py)",
  "founders_paused": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers; cold outreach moves to a separate domain",
  "extra_paused": true,
- "extra_paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers; cold outreach moves to a separate domain"
+ "extra_paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: replaced by team.py (team.coupondonation.com mailboxes)",
+ "team": {
+  "enabled": false,
+  "paused": "",
+  "waiting_for": "Dec 8, 2026: Zoho Mail upgrade to Mail Lite (founder), then team.coupondonation.com added to Zoho with its DNS records, the two mailboxes created and each connected in Composio (TEAM_RUNBOOK.md, Setup)",
+  "domain": "team.coupondonation.com",
+  "senders": [
+   {
+    "key": "harshit",
+    "name": "Harshit Agrawal",
+    "first": "Harshit",
+    "address": "harshit@team.coupondonation.com",
+    "composio_account": "",
+    "account_id": "",
+    "region": "in"
+   },
+   {
+    "key": "srikanth",
+    "name": "Srikanth Guduru",
+    "first": "Srikanth",
+    "address": "srikanth@team.coupondonation.com",
+    "composio_account": "",
+    "account_id": "",
+    "region": "in"
+   }
+  ],
+  "warmup": {
+   "start": 10,
+   "step_per_week": 5,
+   "max": 30
+  },
+  "followup_days": 4,
+  "bounce_pause_pct": 2.0,
+  "bounce_pause_day": 2,
+  "complaint_pause_pct": 0.1
+ }
 }

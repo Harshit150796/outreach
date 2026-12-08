@@ -31,6 +31,14 @@ def events():
         out.append((f"gmail_first:{qid}", qid, v["date"], "First email (Gmail)"))
     for qid, v in xs.get("followups", {}).items():
         out.append((f"fu:{qid}", qid, v["date"], f"Follow-up ({'Gmail' if v['sender'] == 'gmail' else 'Zoho'})"))
+    # team.coupondonation.com mailboxes (team.py, Dec 8, 2026)
+    ts = load("team_state.json", {}) or {}
+    for qid, v in ts.get("sent", {}).items():
+        out.append((f"team_first:{qid}", qid, v["date"], f"First email ({v['sender'].title()})"))
+    for qid, v in ts.get("followups", {}).items():
+        out.append((f"team_fu:{qid}", qid, v["date"], f"Follow-up ({v['sender'].title()})"))
+    xs = dict(xs, suppressed=list(xs.get("suppressed", [])) + list(ts.get("suppressed", [])),
+              replied={**xs.get("replied", {}), **ts.get("replied", {})})
     return out, rs, xs
 
 def fmt_date(iso):
@@ -122,7 +130,8 @@ def main():
     # land in the same email. A blocked or crashed run leaves old pending entries: never let those hold back
     # the call list for emails already sent (that's what stalled the Nov 3 list).
     now = dt.datetime.now(dt.timezone.utc)
-    fresh = [v for v in xs.get("pending", {}).values()
+    ts = load("team_state.json", {}) or {}
+    fresh = [v for v in list(xs.get("pending", {}).values()) + list(ts.get("pending", {}).values())
              if v.get("at") and now - dt.datetime.fromisoformat(v["at"]) < dt.timedelta(minutes=90)]
     if fresh and a.cmd == "send":
         print("Gmail/Zoho send in progress (planned in the last 90 min). Call list waits for its push."); return

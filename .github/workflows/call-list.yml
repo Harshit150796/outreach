@@ -6,7 +6,7 @@ name: Call list email
 on:
   push:
     branches: [main]
-    paths: [extra_state.json]
+    paths: [extra_state.json, team_state.json]
   workflow_run:
     workflows: ["Daily church outreach"]
     types: [completed]

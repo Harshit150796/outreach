@@ -253,8 +253,12 @@ def cmd_plan(a):
         want = ramp(GMAIL_FIRST_RAMP, gdays + 1)
         firsts_today = sum(1 for v in xs["sent"].values() if v["sender"] == "gmail" and v["date"] == tds)
         room = max(0, min(want - firsts_today, GMAIL_DAILY_MAX - len(g_items) - already_today("gmail")))
-        sent_ids = set(rs["sent"]) | set(xs["sent"])
-        emailed = {v["email"].lower() for v in rs["sent"].values()} | {v["email"].lower() for v in xs["sent"].values()}
+        # never a church the team.coupondonation.com mailboxes (team.py) emailed, or anyone who stopped them
+        ts = run.load("team_state.json", {}) or {}
+        team_ids, team_stop = run.extra_taken()
+        sent_ids = set(rs["sent"]) | set(xs["sent"]) | team_ids
+        emailed = ({v["email"].lower() for v in rs["sent"].values()} | {v["email"].lower() for v in xs["sent"].values()}
+                   | {v["email"].lower() for v in ts.get("sent", {}).values()} | team_stop)
         skipped, firsts = 0, []
         web_checks = run.load("web_checks.json", {}) or {}
         for q in queue:

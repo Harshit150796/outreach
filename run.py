@@ -148,6 +148,10 @@ def extra_taken():
     x = load("extra_state.json", {}) or {}
     ids = set(x.get("sent", {})) | {k.split(":", 1)[1] for k in x.get("pending", {}) if k.startswith("gmail_first:")}
     sup = set(e.lower() for e in x.get("suppressed", [])) | set(x.get("bounced", {}))
+    # and the team mailboxes on team.coupondonation.com (team.py, Dec 8, 2026)
+    t = load("team_state.json", {}) or {}
+    ids |= set(t.get("sent", {})) | {k.split(":", 1)[1] for k in t.get("pending", {}) if k.startswith("first:")}
+    sup |= set(e.lower() for e in t.get("suppressed", [])) | set(t.get("bounced", {}))
     return ids, sup
 
 # Old ISP mailboxes (att.net, sbcglobal, roadrunner, msn, aol...) are often abandoned: in October 3 of 12 bounced
