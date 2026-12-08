@@ -1,44 +1,68 @@
 {
-"sent": {},
+"sent": {
+"c43823c946de": {
+"email": "connect@424.church",
+"name": "424 Church",
+"county": "Fresno",
+"date": "2026-12-08",
+"sender": "harshit",
+"subject": "Question about 424 Church",
+"message_id": "1796750896518119300"
+},
+"3909892f0970": {
+"email": "info@bonitaadventist.org",
+"name": "Bonita Valley Seventh-day Adventist Church",
+"county": "San Diego",
+"date": "2026-12-08",
+"sender": "harshit",
+"subject": "Question about Bonita Valley Seventh-day Adventist Church",
+"message_id": "1796750896573130100"
+},
+"08dab9016565": {
+"email": "stpaulfullerton@gmail.com",
+"name": "St Paul Lutheran Church",
+"county": "Orange",
+"date": "2026-12-08",
+"sender": "harshit",
+"subject": "Question about St Paul Lutheran Church",
+"message_id": "1796750896460130200"
+},
+"c08875936c6c": {
+"email": "info@realitysf.com",
+"name": "Reality SF",
+"county": "San Francisco",
+"date": "2026-12-08",
+"sender": "harshit",
+"subject": "Question about Reality SF",
+"message_id": "1796750896573130101"
+},
+"e04ec9c6cabe": {
+"email": "office@fpcmonterey.org",
+"name": "First Presbyterian Church of Monterey",
+"county": "Monterey",
+"date": "2026-12-08",
+"sender": "harshit",
+"subject": "Question about First Presbyterian Church of Monterey",
+"message_id": "1796750897654119300"
+}
+},
 "followups": {},
 "replied": {},
 "bounced": {},
 "suppressed": [],
-"pending": {
-"first:c43823c946de": {
-"date": "2026-12-08",
-"to": "connect@424.church",
-"sender": "harshit",
-"at": "2026-12-08T17:27:50+00:00"
-},
-"first:3909892f0970": {
-"date": "2026-12-08",
-"to": "info@bonitaadventist.org",
-"sender": "harshit",
-"at": "2026-12-08T17:27:50+00:00"
-},
-"first:08dab9016565": {
-"date": "2026-12-08",
-"to": "stpaulfullerton@gmail.com",
-"sender": "harshit",
-"at": "2026-12-08T17:27:50+00:00"
-},
-"first:c08875936c6c": {
-"date": "2026-12-08",
-"to": "info@realitysf.com",
-"sender": "harshit",
-"at": "2026-12-08T17:27:50+00:00"
-},
-"first:e04ec9c6cabe": {
-"date": "2026-12-08",
-"to": "office@fpcmonterey.org",
-"sender": "harshit",
-"at": "2026-12-08T17:27:50+00:00"
-}
-},
+"pending": {},
 "paused": {},
-"started": {},
-"runs": [],
+"started": {
+"harshit": "2026-12-08"
+},
+"runs": [
+{
+"date": "2026-12-08",
+"sent": 5,
+"failed": 0,
+"unknown": 0
+}
+],
 "last_inbox": {
 "harshit": "2026-12-08"
 },
