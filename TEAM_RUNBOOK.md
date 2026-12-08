@@ -1,51 +1,35 @@
-# Church emails from the team mailboxes (weekdays)
+# Church emails from the team's own mailboxes (weekdays)
 
-Founder decision, Dec 8, 2026: cold email to churches goes only from real people's Zoho mailboxes on
-**team.coupondonation.com**, never through Resend, `outreach.coupondonation.com`, Gmail or Zoho hello@. Those
-landed in spam and weighed on coupondonation.com, the domain the site's sign-in codes and receipts come from.
+Founder decisions, Dec 8, 2026: cold email to churches goes only from real people's existing Zoho mailboxes at
+coupondonation.com (no new mailboxes, no subdomain), never through Resend, `outreach.coupondonation.com`, Gmail or
+Zoho hello@. support@ is kept for the site's own emails and is never used here.
 
 `team.py` decides who gets what; the scheduled Claude session only carries the emails to Zoho through Composio and
 writes back what happened. Never change the wording or recipients by hand: the wording in `team.py` was approved
 by the founder on Dec 8, 2026, and any change needs a new approval.
 
-- Senders (config.json → `team.senders`): Harshit Agrawal (harshit@team.coupondonation.com) and Srikanth Guduru
-  (srikanth@team.coupondonation.com). Each signs their own emails and answers their own replies.
+- Senders (config.json → `team.senders`): Harshit Agrawal (harshit.agrawal@coupondonation.com, Composio
+  `zoho_mail_pekin-benu`) and Srikanth Guduru (srikanth.guduru@coupondonation.com; sends once its Composio
+  connection is added and `composio_account` is filled in). Each signs their own emails and answers their own replies.
 - Who: never-emailed churches whose address is shown on the church's own website (`web_checks.json` verdict
   "shown"), the safer addresses first. Spanish-language churches wait until a Spanish wording is approved.
 - What: one plain-text email (about 60 words, no links, images or tracking, one easy question) and one follow-up in
   the same thread after 4 days with no reply. The booking link (config.json `book_call_url`) goes only into a reply
   to someone who answered.
-- How many: per mailbox, 10 a day the first week, 5 more each week, at most 30 (first emails and follow-ups
-  together). Weekdays only.
-- Each mailbox also sends one copy of its first email of the day to the founder's test inbox (`seed_emails`), to see
-  where it lands.
-- Off switches: `team.enabled` false, `team.paused` "<reason>", or `paused` on one sender. A mailbox pauses itself
-  (team_state.json → `paused`) at 2 bounces in one day or over 2% bounces in 14 days once 50 are sent; a person
-  looks at why before clearing it.
+- How many: per mailbox, 5 a day the first week, 5 more each week, at most 20 (first emails and follow-ups
+  together). Weekdays only. Kept low because these mailboxes share coupondonation.com with the site's sign-in codes.
+- Warm-up check: each mailbox sends one copy of its first email of the day to one of the founder's own Gmail inboxes
+  (`team.seed_inboxes`, a different one each day) and step 3b records where it landed. Spam or missing in 2 of the
+  last 3 checks pauses that mailbox. Dec 8, 2026 test from harshit.agrawal@: 3 of 3 in Primary.
+- Off switches: `team.enabled` false, `team.paused` "<reason>", or `paused` on one sender. A mailbox also pauses
+  itself (team_state.json → `paused`) at 2 bounces in one day or over 2% bounces in 14 days once 50 are sent; a
+  person looks at why before clearing it.
+- Google Postmaster Tools (postmaster.google.com, founder's Google account) for coupondonation.com: spam rate must
+  stay under 0.1%. If it goes above, set `team.paused` and tell the founder.
 
-## Setup (once)
-
-1. **Zoho plan (founder).** Zoho Mail Admin Console › Subscription › Mail Lite. The free plan allows 5 users and one
-   domain, and all 5 are used.
-2. **Domain.** Zoho Mail Admin Console › Domains › Add domain: `team.coupondonation.com`. Zoho shows the records to
-   add at GoDaddy (coupondonation.com's DNS): a TXT or CNAME to verify, MX (mx.zoho.in, mx2.zoho.in, mx3.zoho.in),
-   SPF TXT `v=spf1 include:zoho.in ~all` on `team`, and the DKIM TXT on `<selector>._domainkey.team`. DMARC comes from
-   coupondonation.com's own record (`p=quarantine`), which covers the subdomain. Verify all four in Zoho.
-3. **Mailboxes.** Zoho Mail Admin Console › Users › Add: harshit@team.coupondonation.com and
-   srikanth@team.coupondonation.com, display names "Harshit Agrawal" and "Srikanth Guduru". Each person signs in once,
-   sets their own password, and adds the same signature-free setup (team.py writes the signature itself).
-4. **Connect each mailbox in Composio** (Zoho Mail), signed in as that mailbox. Put the connection alias in
-   `composio_account` and the Zoho account id (ZOHO_MAIL_LIST_ACCOUNTS on that connection) in `account_id`.
-5. **Test.** `python3 team.py test --to <founder test inbox> --sender harshit` prints one email to send through
-   `COMPOSIO_MULTI_EXECUTE_TOOL`; check it lands in Primary and reads right. Same for srikanth.
-6. **Google Postmaster Tools** (postmaster.google.com, founder's Google account): add coupondonation.com (it may
-   verify at once through the existing Search Console record) and team.coupondonation.com. Check weekly: spam rate
-   must stay under 0.1%. If it goes above, set `team.paused` and tell the founder.
-7. Set `team.enabled` to true and clear `team.waiting_for`. The founder schedules the weekday session.
-
-**Warm-up habits for the people behind the mailboxes:** use the mailbox normally from day one (a few real emails a
-day to people who know you), answer every reply within one working day, and never send the same text by hand to
-lists. Replies are what earn the Primary tab.
+**Warm-up habits for the people behind the mailboxes:** keep using the mailbox normally (real emails to people who
+know you), answer every reply within one working day, and never paste the same text to lists by hand. Replies are
+what earn the Primary tab.
 
 ## Daily (weekdays), scheduled Claude session
 
@@ -77,6 +61,14 @@ team_state.json first if step 1 changed it). Otherwise commit and push **before 
 `python3 team.py batch --plan /tmp/t_plan.json --start 0 --n 5` prints the exact `tools` array (keys on stderr). Pass
 it unchanged to `COMPOSIO_MULTI_EXECUTE_TOOL`. Repeat with `--start 5`, `--start 10`, … Note per key: success and
 `data.data.messageId`. Stop sending on an auth, rate, limit or quota error, or more than 1 failure in a batch.
+
+### 3b. Where the test copy landed
+For each `seed:<key>` item that was sent: `GMAIL_FETCH_EMAILS` on its `seed_account`, `query "subject:\"<subject>\" newer_than:1d"`,
+`include_spam_trash true`, `verbose false`, `include_payload false`, `max_results 3` (if it isn't there yet, check
+once more a minute later). Labels → where: SPAM → spam; CATEGORY_PROMOTIONS → promotions; CATEGORY_UPDATES → updates;
+INBOX with CATEGORY_PERSONAL (or no category) → primary; not found → missing. Then
+`python3 team.py placement --sender <key> --seed <seed email> --where <where>`. If it was in spam, also move it to the
+inbox (`GMAIL_ADD_LABEL_TO_EMAIL`: add INBOX, remove SPAM): these are the founder's own inboxes and he wants this mail.
 
 ### 4. Record
 Write `/tmp/t_results.json` as `{"<key>": {"ok": true, "message_id": "..."}, "<key>": {"ok": false, "error": "..."}}` for

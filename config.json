@@ -23,10 +23,10 @@
  ],
  "book_call_url": "https://calendly.com/connect-coupondonation/-",
  "web_confirmed_only": true,
- "paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: cold email no longer goes through Resend or outreach.coupondonation.com; church outreach moves to real people's Zoho mailboxes on team.coupondonation.com (team.py)",
+ "paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: cold email no longer goes through Resend or outreach.coupondonation.com; church outreach moves to real people's own Zoho mailboxes at coupondonation.com (team.py)",
  "founders_paused": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers; cold outreach moves to a separate domain",
  "extra_paused": true,
- "extra_paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: replaced by team.py (team.coupondonation.com mailboxes)",
+ "extra_paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: replaced by team.py (harshit.agrawal@ and srikanth.guduru@ mailboxes)",
  "team": {
   "enabled": true,
   "paused": "",
