@@ -44,49 +44,70 @@
 "sender": "harshit",
 "subject": "Question about First Presbyterian Church of Monterey",
 "message_id": "1796750897654119300"
+},
+"4724c07e9f5e": {
+"email": "info@oakave.org",
+"name": "Oak Avenue Church",
+"county": "Sacramento",
+"date": "2026-12-08",
+"sender": "hello",
+"subject": "Question about Oak Avenue Church",
+"message_id": "1796761369722130300"
+},
+"44ad4e11bb37": {
+"email": "info@solachurch.life",
+"name": "Sola Church",
+"county": "Los Angeles",
+"date": "2026-12-08",
+"sender": "hello",
+"subject": "Question about Sola Church",
+"message_id": "1796761369735130200"
+},
+"ae0796b80917": {
+"email": "secretarybeaumontsda@gmail.com",
+"name": "Beaumont Seventh-Day Adventist Church",
+"county": "Riverside",
+"date": "2026-12-08",
+"sender": "hello",
+"subject": "Question about Beaumont Seventh-Day Adventist Church",
+"message_id": "1796761369670119300"
+},
+"84627e3d39c7": {
+"email": "connect@mybeacon.church",
+"name": "Beacon Community Church",
+"county": "Orange",
+"date": "2026-12-08",
+"sender": "hello",
+"subject": "Question about Beacon Community Church",
+"message_id": "1796761369740130200"
+},
+"e423836264de": {
+"email": "churchoffice@trinityorange.org",
+"name": "Trinity Episcopal Church",
+"county": "Orange",
+"date": "2026-12-08",
+"sender": "hello",
+"subject": "Question about Trinity Episcopal Church",
+"message_id": "1796761371350108000"
 }
 },
 "followups": {},
 "replied": {},
 "bounced": {},
 "suppressed": [],
-"pending": {
-"first:4724c07e9f5e": {
-"date": "2026-12-08",
-"to": "info@oakave.org",
-"sender": "hello",
-"at": "2026-12-08T20:22:29+00:00"
-},
-"first:44ad4e11bb37": {
-"date": "2026-12-08",
-"to": "info@solachurch.life",
-"sender": "hello",
-"at": "2026-12-08T20:22:29+00:00"
-},
-"first:ae0796b80917": {
-"date": "2026-12-08",
-"to": "secretarybeaumontsda@gmail.com",
-"sender": "hello",
-"at": "2026-12-08T20:22:29+00:00"
-},
-"first:84627e3d39c7": {
-"date": "2026-12-08",
-"to": "connect@mybeacon.church",
-"sender": "hello",
-"at": "2026-12-08T20:22:29+00:00"
-},
-"first:e423836264de": {
-"date": "2026-12-08",
-"to": "churchoffice@trinityorange.org",
-"sender": "hello",
-"at": "2026-12-08T20:22:29+00:00"
-}
-},
+"pending": {},
 "paused": {},
 "started": {
-"harshit": "2026-12-08"
+"harshit": "2026-12-08",
+"hello": "2026-12-08"
 },
 "runs": [
+{
+"date": "2026-12-08",
+"sent": 5,
+"failed": 0,
+"unknown": 0
+},
 {
 "date": "2026-12-08",
 "sent": 5,
