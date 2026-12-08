@@ -1,0 +1,53 @@
+{
+"sent": {},
+"followups": {},
+"replied": {},
+"bounced": {},
+"suppressed": [],
+"pending": {
+"first:c43823c946de": {
+"date": "2026-12-08",
+"to": "connect@424.church",
+"sender": "harshit",
+"at": "2026-12-08T17:27:50+00:00"
+},
+"first:3909892f0970": {
+"date": "2026-12-08",
+"to": "info@bonitaadventist.org",
+"sender": "harshit",
+"at": "2026-12-08T17:27:50+00:00"
+},
+"first:08dab9016565": {
+"date": "2026-12-08",
+"to": "stpaulfullerton@gmail.com",
+"sender": "harshit",
+"at": "2026-12-08T17:27:50+00:00"
+},
+"first:c08875936c6c": {
+"date": "2026-12-08",
+"to": "info@realitysf.com",
+"sender": "harshit",
+"at": "2026-12-08T17:27:50+00:00"
+},
+"first:e04ec9c6cabe": {
+"date": "2026-12-08",
+"to": "office@fpcmonterey.org",
+"sender": "harshit",
+"at": "2026-12-08T17:27:50+00:00"
+}
+},
+"paused": {},
+"started": {},
+"runs": [],
+"last_inbox": {
+"harshit": "2026-12-08"
+},
+"placement": [
+{
+"date": "2026-12-08",
+"sender": "harshit",
+"seed": "haagrawa123@gmail.com,jack.coupondonation@gmail.com,harshupm789@gmail.com",
+"where": "primary"
+}
+]
+}

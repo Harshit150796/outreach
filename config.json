@@ -28,38 +28,58 @@
  "extra_paused": true,
  "extra_paused_reason": "Founder, Nov 22, 2026: paused while coupondonation.com's Gmail reputation recovers. Dec 8, 2026: replaced by team.py (team.coupondonation.com mailboxes)",
  "team": {
-  "enabled": false,
+  "enabled": true,
   "paused": "",
-  "waiting_for": "Dec 8, 2026: Zoho Mail upgrade to Mail Lite (founder), then team.coupondonation.com added to Zoho with its DNS records, the two mailboxes created and each connected in Composio (TEAM_RUNBOOK.md, Setup)",
-  "domain": "team.coupondonation.com",
+  "waiting_for": "srikanth.guduru@ needs its Composio connection (Zoho Mail, signed in as srikanth.guduru@coupondonation.com) before it sends",
+  "domain": "coupondonation.com",
   "senders": [
    {
     "key": "harshit",
     "name": "Harshit Agrawal",
     "first": "Harshit",
-    "address": "harshit@team.coupondonation.com",
-    "composio_account": "",
-    "account_id": "",
-    "region": "in"
+    "address": "harshit.agrawal@coupondonation.com",
+    "composio_account": "zoho_mail_pekin-benu",
+    "account_id": "4716050000000002002",
+    "region": "in",
+    "folders": {
+     "inbox": "4716050000000002014",
+     "notification": "4716050000000003001",
+     "sent": "4716050000000002022"
+    }
    },
    {
     "key": "srikanth",
     "name": "Srikanth Guduru",
     "first": "Srikanth",
-    "address": "srikanth@team.coupondonation.com",
+    "address": "srikanth.guduru@coupondonation.com",
     "composio_account": "",
-    "account_id": "",
-    "region": "in"
+    "account_id": "6984465000000002002",
+    "region": "in",
+    "folders": {}
    }
   ],
   "warmup": {
-   "start": 10,
+   "start": 5,
    "step_per_week": 5,
-   "max": 30
+   "max": 20
   },
   "followup_days": 4,
   "bounce_pause_pct": 2.0,
   "bounce_pause_day": 2,
+  "seed_inboxes": [
+   {
+    "email": "haagrawa123@gmail.com",
+    "composio": "gmail_acadia-folium"
+   },
+   {
+    "email": "jack.coupondonation@gmail.com",
+    "composio": "gmail_lacy-formyl"
+   },
+   {
+    "email": "harshupm789@gmail.com",
+    "composio": "gmail_sac-padder"
+   }
+  ],
   "complaint_pause_pct": 0.1
  }
 }

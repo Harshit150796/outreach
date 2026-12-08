@@ -1,0 +1,113 @@
+{
+"date": "2026-12-08",
+"items": [
+{
+"key": "first:c43823c946de",
+"sender": "harshit",
+"to": "connect@424.church",
+"subject": "Question about 424 Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "harshit.agrawal@coupondonation.com",
+"toAddress": "connect@424.church",
+"subject": "Question about 424 Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes 424 Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:3909892f0970",
+"sender": "harshit",
+"to": "info@bonitaadventist.org",
+"subject": "Question about Bonita Valley Seventh-day Adventist Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "harshit.agrawal@coupondonation.com",
+"toAddress": "info@bonitaadventist.org",
+"subject": "Question about Bonita Valley Seventh-day Adventist Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Bonita Valley Seventh-day Adventist Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:08dab9016565",
+"sender": "harshit",
+"to": "stpaulfullerton@gmail.com",
+"subject": "Question about St Paul Lutheran Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "harshit.agrawal@coupondonation.com",
+"toAddress": "stpaulfullerton@gmail.com",
+"subject": "Question about St Paul Lutheran Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes St Paul Lutheran Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:c08875936c6c",
+"sender": "harshit",
+"to": "info@realitysf.com",
+"subject": "Question about Reality SF",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "harshit.agrawal@coupondonation.com",
+"toAddress": "info@realitysf.com",
+"subject": "Question about Reality SF",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Reality SF help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:e04ec9c6cabe",
+"sender": "harshit",
+"to": "office@fpcmonterey.org",
+"subject": "Question about First Presbyterian Church of Monterey",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "harshit.agrawal@coupondonation.com",
+"toAddress": "office@fpcmonterey.org",
+"subject": "Question about First Presbyterian Church of Monterey",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes First Presbyterian Church of Monterey help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "seed:harshit",
+"sender": "harshit",
+"to": "harshupm789@gmail.com",
+"seed_account": "gmail_sac-padder",
+"subject": "Question about 424 Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "harshit.agrawal@coupondonation.com",
+"toAddress": "harshupm789@gmail.com",
+"subject": "Question about 424 Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes 424 Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+}
+],
+"notes": [
+"srikanth: not connected yet (address, composio_account and account_id are needed in config.json). Skipped.",
+"harshit: cap 5 today, 5 first emails, 0 follow-ups.",
+"3275 website-confirmed churches still waiting after today."
+]
+}

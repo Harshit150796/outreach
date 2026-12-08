@@ -1,14 +1,17 @@
 # -*- coding: utf-8 -*-
-"""Church outreach from real people's Zoho mailboxes on team.coupondonation.com (founder decision, Dec 8, 2026).
+"""Church outreach from real people's own Zoho mailboxes at coupondonation.com (founder decisions, Dec 8, 2026).
 
 Replaces cold email through Resend (hello@outreach.coupondonation.com), Gmail and Zoho hello@, which landed in spam.
-Each sender is a real person with their own mailbox, who signs their own emails and answers the replies.
+Each sender is a real person with their own existing mailbox (harshit.agrawal@, srikanth.guduru@; the founder chose
+not to add mailboxes or a subdomain), who signs their own emails and answers the replies. support@ stays for the
+site's own emails and is never used here.
 
   python3 team.py inbox --sender harshit --file msgs.json   # replies, "no thanks", bounces seen in that mailbox
   python3 team.py plan --out plan.json                       # today's emails (and reserves them as pending)
   python3 team.py batch --plan plan.json --start 0 --n 5     # the exact tools array for COMPOSIO_MULTI_EXECUTE_TOOL
   python3 team.py record --plan plan.json --results res.json
   python3 team.py reconcile --found found.json
+  python3 team.py placement --sender harshit --seed a@gmail.com --where primary|promotions|updates|spam|missing
   python3 team.py status
   python3 team.py test --to you@example.com --sender harshit [--kind first|followup]
 
@@ -16,7 +19,10 @@ This script never sends anything itself; the weekday scheduled Claude session ca
 Composio (TEAM_RUNBOOK.md). Rules (founder, Dec 8, 2026):
   - plain text, 50-90 words, no links, images or tracking, one easy question; the booking link only in a reply
   - only churches whose address is shown on the church's own website, never emailed before by any sender
-  - warm-up per mailbox: 10 a day the first week, +5 each week, at most 30 (first emails and follow-ups together)
+  - warm-up per mailbox: 5 a day the first week, +5 each week, at most 20 (first emails and follow-ups together);
+    lower than a separate domain would allow, because these mailboxes share coupondonation.com with sign-in codes
+  - each mailbox sends one copy of its day's first email to one of the founder's own Gmail inboxes (seed_inboxes)
+    and the session records where it landed; spam or missing in 2 of the last 3 checks pauses that mailbox
   - one follow-up in the same thread after 4 days with no reply; weekdays only (Sunday is a church's busiest day)
   - a mailbox pauses itself at 2 bounces in a day or over 2% bounces in 14 days (once 50 are sent)
 Files: config.json "team" (senders, switches), team_state.json (what happened). Shares the "already emailed"
@@ -56,7 +62,8 @@ Bringing this back up in case it got buried. Would a short overview be useful fo
 def tcfg():
     t = dict(run.CFG.get("team") or {})
     t.setdefault("senders", [])
-    t.setdefault("warmup", {"start": 10, "step_per_week": 5, "max": 30})
+    t.setdefault("warmup", {"start": 5, "step_per_week": 5, "max": 20})
+    t.setdefault("seed_inboxes", [])
     t.setdefault("followup_days", 4)
     t.setdefault("bounce_pause_pct", 2.0)
     t.setdefault("bounce_pause_day", 2)
@@ -70,7 +77,7 @@ def today():
 def tstate():
     s = run.load("team_state.json", None) or {}
     for k, v in (("sent", {}), ("followups", {}), ("replied", {}), ("bounced", {}), ("suppressed", []),
-                 ("pending", {}), ("paused", {}), ("started", {}), ("runs", []), ("last_inbox", {})):
+                 ("pending", {}), ("paused", {}), ("started", {}), ("runs", []), ("last_inbox", {}), ("placement", [])):
         s.setdefault(k, v)
     return s
 
@@ -129,6 +136,11 @@ def per_day(t, ts, key, td):
     start = ts["started"].get(key)
     weeks = 0 if not start else max(0, (td - dt.date.fromisoformat(start)).days // 7)
     return min(int(w["max"]), int(w["start"]) + int(w["step_per_week"]) * weeks)
+
+
+def placement_bad(ts, key):
+    last = [p["where"] for p in ts["placement"] if p["sender"] == key][-3:]
+    return sum(1 for w in last if w in ("spam", "missing")) >= 2
 
 
 def sender_stats(ts, key, since):
@@ -230,6 +242,8 @@ def cmd_plan(a):
                 ts["paused"][k] = f"{tds}: {today_b} bounces today"
             elif n >= 50 and 100.0 * b / n > float(t["bounce_pause_pct"]):
                 ts["paused"][k] = f"{tds}: {b} bounces of {n} sent in 14 days"
+            elif placement_bad(ts, k):
+                ts["paused"][k] = f"{tds}: test copies landed in spam or went missing in 2 of the last 3 checks"
     senders = ready_senders(t, ts, tds, res)
     ids, emailed, sup, replied = everyone()
     qmap = {q["id"]: q for q in run.load("queue.json")}
@@ -270,14 +284,17 @@ def cmd_plan(a):
             room[s["key"]] -= 1
             if room[s["key"]] <= 0:
                 active.remove(s)
-    # one copy of each mailbox's first email to the founder's test inbox, to see where it lands
-    for s in senders:
+    # one copy of each mailbox's first email to one of the founder's own Gmail inboxes (a different one each day),
+    # so the session can see where it lands (step 3b) before the next day's emails go out
+    seeds = t["seed_inboxes"]
+    for i, s in enumerate(senders):
         mine = [it for it in res["items"] if it["sender"] == s["key"] and it["key"].startswith("first:")]
-        for seed in (run.CFG.get("seed_emails") or [])[:1]:
-            if mine:
-                args = dict(mine[0]["args"], toAddress=seed, subject=mine[0]["subject"])
-                res["items"].append({"key": f"seed:{s['key']}", "sender": s["key"], "to": seed, "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-                                     "account": s["composio_account"], "args": args})
+        if mine and seeds:
+            seed = seeds[(td.toordinal() + i) % len(seeds)]
+            args = dict(mine[0]["args"], toAddress=seed["email"])
+            res["items"].append({"key": f"seed:{s['key']}", "sender": s["key"], "to": seed["email"], "seed_account": seed["composio"],
+                                 "subject": mine[0]["subject"], "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+                                 "account": s["composio_account"], "args": args})
     for s in senders:
         k = s["key"]
         nf = sum(1 for it in res["items"] if it["sender"] == k and it["key"].startswith("first:"))
@@ -365,6 +382,18 @@ def cmd_reconcile(a):
         os.remove(tp); os.remove(tr)
 
 
+def cmd_placement(a):
+    """Where today's test copy landed in the founder's Gmail: primary, promotions, updates, spam or missing."""
+    ts = tstate()
+    ts["placement"].append({"date": today().isoformat(), "sender": a.sender, "seed": a.seed, "where": a.where})
+    ts["placement"] = ts["placement"][-200:]
+    if placement_bad(ts, a.sender) and not ts["paused"].get(a.sender):
+        ts["paused"][a.sender] = f"{today().isoformat()}: test copies landed in spam or went missing in 2 of the last 3 checks"
+    save(ts)
+    print(json.dumps({"sender": a.sender, "last": [p["where"] for p in ts["placement"] if p["sender"] == a.sender][-5:],
+                      "paused": ts["paused"].get(a.sender, "")}))
+
+
 def cmd_status(a):
     t, ts = tcfg(), tstate()
     td = today()
@@ -377,6 +406,7 @@ def cmd_status(a):
                                "sent_bounced_14d": sender_stats(ts, s["key"], since14)} for s in t["senders"]},
         "first_sent": len(ts["sent"]), "followups": len(ts["followups"]), "replies": len(ts["replied"]),
         "optouts": len(ts["suppressed"]), "bounces": len(ts["bounced"]), "pending": len(ts["pending"]),
+        "placement_last": {s["key"]: [p["where"] for p in ts["placement"] if p["sender"] == s["key"]][-5:] for s in t["senders"]},
         "ready_churches": len(ready_queue(sup, replied, ids, emailed))}, indent=1))
 
 
@@ -404,6 +434,8 @@ if __name__ == "__main__":
     p = sub.add_parser("batch"); p.add_argument("--plan", required=True); p.add_argument("--start", type=int, default=0); p.add_argument("--n", type=int, default=5); p.set_defaults(f=cmd_batch)
     p = sub.add_parser("record"); p.add_argument("--plan", required=True); p.add_argument("--results", required=True); p.set_defaults(f=cmd_record)
     p = sub.add_parser("reconcile"); p.add_argument("--found", required=True); p.set_defaults(f=cmd_reconcile)
+    p = sub.add_parser("placement"); p.add_argument("--sender", required=True); p.add_argument("--seed", required=True)
+    p.add_argument("--where", required=True, choices=["primary", "promotions", "updates", "social", "forums", "spam", "missing"]); p.set_defaults(f=cmd_placement)
     p = sub.add_parser("status"); p.set_defaults(f=cmd_status)
     p = sub.add_parser("test"); p.add_argument("--to", required=True); p.add_argument("--sender", required=True)
     p.add_argument("--kind", choices=["first", "followup"], default="first"); p.set_defaults(f=cmd_test)
