@@ -1554,9 +1554,14 @@
 "resend:ff8cc5b03861",
 "team_first:08dab9016565",
 "team_first:3909892f0970",
+"team_first:44ad4e11bb37",
+"team_first:4724c07e9f5e",
+"team_first:84627e3d39c7",
+"team_first:ae0796b80917",
 "team_first:c08875936c6c",
 "team_first:c43823c946de",
-"team_first:e04ec9c6cabe"
+"team_first:e04ec9c6cabe",
+"team_first:e423836264de"
 ],
 "sent": [
 {
@@ -1713,6 +1718,11 @@
 "date": "2026-12-08",
 "churches": 5,
 "resend_id": "01a256b3-2ddd-7121-ae2a-b1668583bbce"
+},
+{
+"date": "2026-12-08",
+"churches": 5,
+"resend_id": "01a25752-fab8-77a5-8d11-94621d080ddd"
 }
 ]
 }
