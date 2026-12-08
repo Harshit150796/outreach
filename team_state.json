@@ -50,7 +50,38 @@
 "replied": {},
 "bounced": {},
 "suppressed": [],
-"pending": {},
+"pending": {
+"first:4724c07e9f5e": {
+"date": "2026-12-08",
+"to": "info@oakave.org",
+"sender": "hello",
+"at": "2026-12-08T20:22:29+00:00"
+},
+"first:44ad4e11bb37": {
+"date": "2026-12-08",
+"to": "info@solachurch.life",
+"sender": "hello",
+"at": "2026-12-08T20:22:29+00:00"
+},
+"first:ae0796b80917": {
+"date": "2026-12-08",
+"to": "secretarybeaumontsda@gmail.com",
+"sender": "hello",
+"at": "2026-12-08T20:22:29+00:00"
+},
+"first:84627e3d39c7": {
+"date": "2026-12-08",
+"to": "connect@mybeacon.church",
+"sender": "hello",
+"at": "2026-12-08T20:22:29+00:00"
+},
+"first:e423836264de": {
+"date": "2026-12-08",
+"to": "churchoffice@trinityorange.org",
+"sender": "hello",
+"at": "2026-12-08T20:22:29+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08"
@@ -64,7 +95,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-08"
+"harshit": "2026-12-08",
+"hello": "2026-12-08"
 },
 "placement": [
 {
