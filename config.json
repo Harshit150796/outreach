@@ -30,7 +30,7 @@
  "team": {
   "enabled": true,
   "paused": "",
-  "waiting_for": "srikanth.guduru@ needs its Composio connection (Zoho Mail, signed in as srikanth.guduru@coupondonation.com) before it sends",
+  "waiting_for": "",
   "domain": "coupondonation.com",
   "senders": [
    {
@@ -48,14 +48,18 @@
     }
    },
    {
-    "key": "srikanth",
-    "name": "Srikanth Guduru",
-    "first": "Srikanth",
-    "address": "srikanth.guduru@coupondonation.com",
-    "composio_account": "",
-    "account_id": "6984465000000002002",
+    "key": "hello",
+    "name": "Harshit Agrawal",
+    "first": "Harshit",
+    "address": "hello@coupondonation.com",
+    "composio_account": "zoho_mail_ungot-snail",
+    "account_id": "5347274000000002002",
     "region": "in",
-    "folders": {}
+    "folders": {
+     "inbox": "5347274000000002008",
+     "notification": "5347274000000003001",
+     "sent": "5347274000000002012"
+    }
    }
   ],
   "warmup": {
@@ -80,6 +84,7 @@
     "composio": "gmail_sac-padder"
    }
   ],
-  "complaint_pause_pct": 0.1
+  "complaint_pause_pct": 0.1,
+  "note": "Founder, Dec 8, 2026: no Srikanth mailbox; hello@ renamed to show Harshit Agrawal and sends church emails alongside harshit.agrawal@. support@ never sends cold email."
  }
 }

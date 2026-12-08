@@ -92,6 +92,12 @@ def dom(e):
     return e.rsplit("@", 1)[-1].lower()
 
 
+def sender_from(snd):
+    """"Harshit Agrawal <hello@coupondonation.com>": Zoho's API keeps the name this way (a bare address shows only
+    the part before the @ in Gmail)."""
+    return f'{snd["name"]} <{snd["address"]}>' if snd.get("name") else snd["address"]
+
+
 def greeting(q):
     sal = (q.get("salutation") or "").strip()
     return f"Hi {sal}," if sal else "Hi there,"
@@ -265,7 +271,7 @@ def cmd_plan(a):
             res["items"].append({"key": f"fu:{qid}", "sender": k, "to": v["email"], "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
                                  "account": s["composio_account"],
                                  "args": {"accountId": s["account_id"], "region": s.get("region", "in"), "messageId": v["message_id"],
-                                          "fromAddress": s["address"], "toAddress": v["email"], "subject": "Re: " + v["subject"],
+                                          "fromAddress": sender_from(s), "toAddress": v["email"], "subject": "Re: " + v["subject"],
                                           "content": followup_text(qmap[qid], s), "mailFormat": "plaintext"}})
             room[k] -= 1
     # first emails, shared out one by one so every mailbox gets its share of the safest addresses
@@ -279,7 +285,7 @@ def cmd_plan(a):
             subj, body = first_text(q, s)
             res["items"].append({"key": f"first:{q['id']}", "sender": s["key"], "to": q["email"], "subject": subj,
                                  "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL", "account": s["composio_account"],
-                                 "args": {"accountId": s["account_id"], "region": s.get("region", "in"), "fromAddress": s["address"],
+                                 "args": {"accountId": s["account_id"], "region": s.get("region", "in"), "fromAddress": sender_from(s),
                                           "toAddress": q["email"], "subject": subj, "content": body, "mailFormat": "plaintext"}})
             room[s["key"]] -= 1
             if room[s["key"]] <= 0:
@@ -420,7 +426,7 @@ def cmd_test(a):
     else:
         subj, body = "Re: " + first_text(q, s)[0], followup_text(q, s)
     print(json.dumps({"tool_slug": "ZOHO_MAIL_MESSAGES_SEND_EMAIL", "account": s.get("composio_account"),
-                      "arguments": {"accountId": s.get("account_id"), "region": s.get("region", "in"), "fromAddress": s.get("address"),
+                      "arguments": {"accountId": s.get("account_id"), "region": s.get("region", "in"), "fromAddress": sender_from(s),
                                     "toAddress": a.to, "subject": "[TEST] " + subj, "content": body, "mailFormat": "plaintext"}},
                      ensure_ascii=False, indent=1))
     words = len(re.findall(r"[A-Za-z0-9'’-]+", body.split("\n\n" + s["name"])[0]))

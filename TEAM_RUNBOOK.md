@@ -8,9 +8,10 @@ Zoho hello@. support@ is kept for the site's own emails and is never used here.
 writes back what happened. Never change the wording or recipients by hand: the wording in `team.py` was approved
 by the founder on Dec 8, 2026, and any change needs a new approval.
 
-- Senders (config.json → `team.senders`): Harshit Agrawal (harshit.agrawal@coupondonation.com, Composio
-  `zoho_mail_pekin-benu`) and Srikanth Guduru (srikanth.guduru@coupondonation.com; sends once its Composio
-  connection is added and `composio_account` is filled in). Each signs their own emails and answers their own replies.
+- Senders (config.json → `team.senders`): harshit.agrawal@coupondonation.com (Composio `zoho_mail_pekin-benu`) and
+  hello@coupondonation.com (Composio `zoho_mail_ungot-snail`, renamed in Zoho to show "Harshit Agrawal" on Dec 8,
+  2026). Both are Harshit, who signs the emails and answers the replies. Emails go out as "Harshit Agrawal <address>".
+  Srikanth's mailbox is not used (founder, Dec 8, 2026).
 - Who: never-emailed churches whose address is shown on the church's own website (`web_checks.json` verdict
   "shown"), the safer addresses first. Spanish-language churches wait until a Spanish wording is approved.
 - What: one plain-text email (about 60 words, no links, images or tracking, one easy question) and one follow-up in
