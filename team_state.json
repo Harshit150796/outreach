@@ -89,6 +89,96 @@
 "sender": "hello",
 "subject": "Question about Trinity Episcopal Church",
 "message_id": "1796761371350108000"
+},
+"ae0a2af9530b": {
+"email": "office@hilltopsd.com",
+"name": "Hilltop Church",
+"county": "Los Angeles",
+"date": "2026-12-09",
+"sender": "harshit",
+"subject": "Question about Hilltop Church",
+"message_id": "1796828102990130301"
+},
+"341850a2b80e": {
+"email": "visitridgeview@gmail.com",
+"name": "Ridgeview Church",
+"county": "San Bernardino",
+"date": "2026-12-09",
+"sender": "hello",
+"subject": "Question about Ridgeview Church",
+"message_id": "1796828103007130200"
+},
+"83f43b2017c5": {
+"email": "hello@connectionpointchurch.faith",
+"name": "Connection Point Church",
+"county": "Solano",
+"date": "2026-12-09",
+"sender": "harshit",
+"subject": "Question about Connection Point Church",
+"message_id": "1796828102990130300"
+},
+"71ba042adbfb": {
+"email": "info@nlclahabra.com",
+"name": "New Life Church of La Habra",
+"county": "Orange",
+"date": "2026-12-09",
+"sender": "hello",
+"subject": "Question about New Life Church of La Habra",
+"message_id": "1796828102998130300"
+},
+"40f3143135f7": {
+"email": "centerchurchteam@gmail.com",
+"name": "Center Church",
+"county": "Orange",
+"date": "2026-12-09",
+"sender": "harshit",
+"subject": "Question about Center Church",
+"message_id": "1796828105241119300"
+},
+"ce0f92fda16f": {
+"email": "office@hopechristianchurch.net",
+"name": "Hope Christian Church",
+"county": "Solano",
+"date": "2026-12-09",
+"sender": "hello",
+"subject": "Question about Hope Christian Church",
+"message_id": "1796828127709130200"
+},
+"1bb16492efa8": {
+"email": "info@themissionchurch.net",
+"name": "The Mission Church Carlsbad",
+"county": "San Diego",
+"date": "2026-12-09",
+"sender": "harshit",
+"subject": "Question about The Mission Church Carlsbad",
+"message_id": "1796828127833108000"
+},
+"bdd99d2518c9": {
+"email": "info@thecollide.com",
+"name": "Collide City Church",
+"county": "Alameda",
+"date": "2026-12-09",
+"sender": "hello",
+"subject": "Question about Collide City Church",
+"message_id": "1796828127728130100"
+},
+"c5e21f8cde4a": {
+"email": "epic.info@gmail.com",
+"name": "epic church of hanford",
+"county": "Kings",
+"date": "2026-12-09",
+"sender": "harshit",
+"subject": "Question about Epic Church Of Hanford",
+"message_id": "1796828127758130100"
+},
+"9de22a06a0fd": {
+"email": "office@cambriapres.org",
+"name": "Cambria Community Presbyterian",
+"county": "San Luis Obispo",
+"date": "2026-12-09",
+"sender": "hello",
+"subject": "Question about Cambria Community Presbyterian",
+"message_id": "1796828129909119300"
 }
 },
 "followups": {},
@@ -104,68 +194,7 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {
-"first:ae0a2af9530b": {
-"date": "2026-12-09",
-"to": "office@hilltopsd.com",
-"sender": "harshit",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:341850a2b80e": {
-"date": "2026-12-09",
-"to": "visitridgeview@gmail.com",
-"sender": "hello",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:83f43b2017c5": {
-"date": "2026-12-09",
-"to": "hello@connectionpointchurch.faith",
-"sender": "harshit",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:71ba042adbfb": {
-"date": "2026-12-09",
-"to": "info@nlclahabra.com",
-"sender": "hello",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:40f3143135f7": {
-"date": "2026-12-09",
-"to": "centerchurchteam@gmail.com",
-"sender": "harshit",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:ce0f92fda16f": {
-"date": "2026-12-09",
-"to": "office@hopechristianchurch.net",
-"sender": "hello",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:1bb16492efa8": {
-"date": "2026-12-09",
-"to": "info@themissionchurch.net",
-"sender": "harshit",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:bdd99d2518c9": {
-"date": "2026-12-09",
-"to": "info@thecollide.com",
-"sender": "hello",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:c5e21f8cde4a": {
-"date": "2026-12-09",
-"to": "epic.info@gmail.com",
-"sender": "harshit",
-"at": "2026-12-09T14:54:37+00:00"
-},
-"first:9de22a06a0fd": {
-"date": "2026-12-09",
-"to": "office@cambriapres.org",
-"sender": "hello",
-"at": "2026-12-09T14:54:37+00:00"
-}
-},
+"pending": {},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -181,6 +210,12 @@
 {
 "date": "2026-12-08",
 "sent": 5,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-09",
+"sent": 10,
 "failed": 0,
 "unknown": 0
 }
@@ -200,6 +235,18 @@
 "date": "2026-12-08",
 "sender": "hello",
 "seed": "haagrawa123@gmail.com,jack.coupondonation@gmail.com,harshupm789@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-09",
+"sender": "harshit",
+"seed": "haagrawa123@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-09",
+"sender": "hello",
+"seed": "jack.coupondonation@gmail.com",
 "where": "primary"
 }
 ]
