@@ -1,113 +1,216 @@
 {
-"date": "2026-12-08",
+"date": "2026-12-09",
 "items": [
 {
-"key": "first:4724c07e9f5e",
-"sender": "hello",
-"to": "info@oakave.org",
-"subject": "Question about Oak Avenue Church",
+"key": "first:ae0a2af9530b",
+"sender": "harshit",
+"to": "office@hilltopsd.com",
+"subject": "Question about Hilltop Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "info@oakave.org",
-"subject": "Question about Oak Avenue Church",
-"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Oak Avenue Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "office@hilltopsd.com",
+"subject": "Question about Hilltop Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Hilltop Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "first:44ad4e11bb37",
+"key": "first:341850a2b80e",
 "sender": "hello",
-"to": "info@solachurch.life",
-"subject": "Question about Sola Church",
+"to": "visitridgeview@gmail.com",
+"subject": "Question about Ridgeview Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "info@solachurch.life",
-"subject": "Question about Sola Church",
-"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Sola Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"toAddress": "visitridgeview@gmail.com",
+"subject": "Question about Ridgeview Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Ridgeview Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "first:ae0796b80917",
-"sender": "hello",
-"to": "secretarybeaumontsda@gmail.com",
-"subject": "Question about Beaumont Seventh-Day Adventist Church",
+"key": "first:83f43b2017c5",
+"sender": "harshit",
+"to": "hello@connectionpointchurch.faith",
+"subject": "Question about Connection Point Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "secretarybeaumontsda@gmail.com",
-"subject": "Question about Beaumont Seventh-Day Adventist Church",
-"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Beaumont Seventh-Day Adventist Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "hello@connectionpointchurch.faith",
+"subject": "Question about Connection Point Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Connection Point Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "first:84627e3d39c7",
+"key": "first:71ba042adbfb",
 "sender": "hello",
-"to": "connect@mybeacon.church",
-"subject": "Question about Beacon Community Church",
+"to": "info@nlclahabra.com",
+"subject": "Question about New Life Church of La Habra",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "connect@mybeacon.church",
-"subject": "Question about Beacon Community Church",
-"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Beacon Community Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"toAddress": "info@nlclahabra.com",
+"subject": "Question about New Life Church of La Habra",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes New Life Church of La Habra help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "first:e423836264de",
+"key": "first:40f3143135f7",
+"sender": "harshit",
+"to": "centerchurchteam@gmail.com",
+"subject": "Question about Center Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "centerchurchteam@gmail.com",
+"subject": "Question about Center Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Center Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:ce0f92fda16f",
 "sender": "hello",
-"to": "churchoffice@trinityorange.org",
-"subject": "Question about Trinity Episcopal Church",
+"to": "office@hopechristianchurch.net",
+"subject": "Question about Hope Christian Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "churchoffice@trinityorange.org",
-"subject": "Question about Trinity Episcopal Church",
-"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Trinity Episcopal Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"toAddress": "office@hopechristianchurch.net",
+"subject": "Question about Hope Christian Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Hope Christian Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:1bb16492efa8",
+"sender": "harshit",
+"to": "info@themissionchurch.net",
+"subject": "Question about The Mission Church Carlsbad",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "info@themissionchurch.net",
+"subject": "Question about The Mission Church Carlsbad",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes The Mission Church Carlsbad help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:bdd99d2518c9",
+"sender": "hello",
+"to": "info@thecollide.com",
+"subject": "Question about Collide City Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "info@thecollide.com",
+"subject": "Question about Collide City Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Collide City Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:c5e21f8cde4a",
+"sender": "harshit",
+"to": "epic.info@gmail.com",
+"subject": "Question about Epic Church Of Hanford",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "epic.info@gmail.com",
+"subject": "Question about Epic Church Of Hanford",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Epic Church Of Hanford help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "first:9de22a06a0fd",
+"sender": "hello",
+"to": "office@cambriapres.org",
+"subject": "Question about Cambria Community Presbyterian",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "office@cambriapres.org",
+"subject": "Question about Cambria Community Presbyterian",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Cambria Community Presbyterian help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "seed:harshit",
+"sender": "harshit",
+"to": "haagrawa123@gmail.com",
+"seed_account": "gmail_acadia-folium",
+"subject": "Question about Hilltop Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "haagrawa123@gmail.com",
+"subject": "Question about Hilltop Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Hilltop Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
 "mailFormat": "plaintext"
 }
 },
 {
 "key": "seed:hello",
 "sender": "hello",
-"to": "haagrawa123@gmail.com",
-"seed_account": "gmail_acadia-folium",
-"subject": "Question about Oak Avenue Church",
+"to": "jack.coupondonation@gmail.com",
+"seed_account": "gmail_lacy-formyl",
+"subject": "Question about Ridgeview Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "haagrawa123@gmail.com",
-"subject": "Question about Oak Avenue Church",
-"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Oak Avenue Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
+"toAddress": "jack.coupondonation@gmail.com",
+"subject": "Question about Ridgeview Church",
+"content": "Hi there,\n\nI'm Harshit, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.\n\nDoes Ridgeview Church help local families with food or other basics? If so, would a short overview be useful?\n\nHarshit Agrawal\nCouponDonation\n300 Creek View Road, Suite 209, Newark, DE 19711\nReply \"no thanks\" and I won't write again.",
 "mailFormat": "plaintext"
 }
 }
 ],
 "notes": [
-"harshit: cap 5 today, 0 first emails, 0 follow-ups.",
+"harshit: cap 5 today, 5 first emails, 0 follow-ups.",
 "hello: cap 5 today, 5 first emails, 0 follow-ups.",
-"3270 website-confirmed churches still waiting after today."
+"3260 website-confirmed churches still waiting after today."
 ]
 }

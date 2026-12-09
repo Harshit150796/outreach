@@ -92,10 +92,80 @@
 }
 },
 "followups": {},
-"replied": {},
-"bounced": {},
-"suppressed": [],
-"pending": {},
+"replied": {
+"secretarybeaumontsda@gmail.com": "2026-12-09"
+},
+"bounced": {
+"connect@mybeacon.church": {
+"date": "2026-12-09",
+"sender": "hello"
+}
+},
+"suppressed": [
+"secretarybeaumontsda@gmail.com"
+],
+"pending": {
+"first:ae0a2af9530b": {
+"date": "2026-12-09",
+"to": "office@hilltopsd.com",
+"sender": "harshit",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:341850a2b80e": {
+"date": "2026-12-09",
+"to": "visitridgeview@gmail.com",
+"sender": "hello",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:83f43b2017c5": {
+"date": "2026-12-09",
+"to": "hello@connectionpointchurch.faith",
+"sender": "harshit",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:71ba042adbfb": {
+"date": "2026-12-09",
+"to": "info@nlclahabra.com",
+"sender": "hello",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:40f3143135f7": {
+"date": "2026-12-09",
+"to": "centerchurchteam@gmail.com",
+"sender": "harshit",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:ce0f92fda16f": {
+"date": "2026-12-09",
+"to": "office@hopechristianchurch.net",
+"sender": "hello",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:1bb16492efa8": {
+"date": "2026-12-09",
+"to": "info@themissionchurch.net",
+"sender": "harshit",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:bdd99d2518c9": {
+"date": "2026-12-09",
+"to": "info@thecollide.com",
+"sender": "hello",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:c5e21f8cde4a": {
+"date": "2026-12-09",
+"to": "epic.info@gmail.com",
+"sender": "harshit",
+"at": "2026-12-09T14:54:37+00:00"
+},
+"first:9de22a06a0fd": {
+"date": "2026-12-09",
+"to": "office@cambriapres.org",
+"sender": "hello",
+"at": "2026-12-09T14:54:37+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -116,8 +186,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-08",
-"hello": "2026-12-08"
+"harshit": "2026-12-09",
+"hello": "2026-12-09"
 },
 "placement": [
 {
