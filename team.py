@@ -136,12 +136,36 @@ def blocked(email, sup, replied):
     return dom(e) not in FREE and any(dom(r) == dom(e) for r in replied)  # someone at that church answered
 
 
-def per_day(t, ts, key, td):
-    """Warm-up cap for one mailbox today: start, +step for each full week since its first send, at most max."""
+def ramp(t, ts, key, td):
+    """The warm-up level for one mailbox today: start, +step for each full week since its first send, at most max."""
     w = t["warmup"]
     start = ts["started"].get(key)
     weeks = 0 if not start else max(0, (td - dt.date.fromisoformat(start)).days // 7)
     return min(int(w["max"]), int(w["start"]) + int(w["step_per_week"]) * weeks)
+
+
+def hold_reason(t, ts, key, td):
+    """Why a mailbox shouldn't grow today (founder, Dec 10, 2026: grow only while emails land in Primary), or None.
+    The newest test copy outside Primary, or over 1% bounces in 14 days once 50 are sent, holds it back."""
+    last = [p["where"] for p in ts["placement"] if p["sender"] == key][-1:]
+    if last and last[0] in ("spam", "missing"):
+        return f"the last test copy was {last[0]}", "start"
+    if last and last[0] != "primary":
+        return f"the last test copy landed in {last[0].capitalize()}, not Primary", "step"
+    n, b = sender_stats(ts, key, (td - dt.timedelta(days=14)).isoformat())
+    if n >= 50 and 100.0 * b / n > 1.0:
+        return f"{b} bounces of {n} sent in 14 days (over 1%)", "step"
+    return None
+
+
+def per_day(t, ts, key, td):
+    """Today's cap: the warm-up level, one step back while held, back to the start level after spam or a missing copy."""
+    cap = ramp(t, ts, key, td)
+    held = hold_reason(t, ts, key, td)
+    if not held:
+        return cap
+    w = t["warmup"]
+    return int(w["start"]) if held[1] == "start" else max(int(w["start"]), cap - int(w["step_per_week"]))
 
 
 def placement_bad(ts, key):
@@ -305,7 +329,9 @@ def cmd_plan(a):
         k = s["key"]
         nf = sum(1 for it in res["items"] if it["sender"] == k and it["key"].startswith("first:"))
         nu = sum(1 for it in res["items"] if it["sender"] == k and it["key"].startswith("fu:"))
-        res["notes"].append(f"{k}: cap {per_day(t, ts, k, td)} today, {nf} first emails, {nu} follow-ups.")
+        held = hold_reason(t, ts, k, td)
+        res["notes"].append(f"{k}: cap {per_day(t, ts, k, td)} today, {nf} first emails, {nu} follow-ups."
+                            + (f" Held below its warm-up level ({ramp(t, ts, k, td)}) because {held[0]}." if held else ""))
     left = len(ready_queue(sup, replied, ids | {it["key"].split(':', 1)[1] for it in res["items"] if it["key"].startswith("first:")}, emailed))
     res["notes"].append(f"{left} website-confirmed churches still waiting after today.")
     for it in res["items"]:

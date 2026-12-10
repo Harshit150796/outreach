@@ -65,7 +65,7 @@
   "warmup": {
    "start": 5,
    "step_per_week": 5,
-   "max": 20
+   "max": 30
   },
   "followup_days": 4,
   "bounce_pause_pct": 2.0,
@@ -85,6 +85,6 @@
    }
   ],
   "complaint_pause_pct": 0.1,
-  "note": "Founder, Dec 8, 2026: no Srikanth mailbox; hello@ renamed to show Harshit Agrawal and sends church emails alongside harshit.agrawal@. support@ never sends cold email."
+  "note": "Founder, Dec 8, 2026: no Srikanth mailbox; hello@ renamed to show Harshit Agrawal and sends church emails alongside harshit.agrawal@. support@ never sends cold email. Founder, Dec 10, 2026: raise each mailbox to 30 a day (from 20), slowly, with follow-ups on, only while test copies land in Primary."
  }
 }

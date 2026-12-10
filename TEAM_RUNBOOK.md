@@ -17,8 +17,12 @@ by the founder on Dec 8, 2026, and any change needs a new approval.
 - What: one plain-text email (about 60 words, no links, images or tracking, one easy question) and one follow-up in
   the same thread after 4 days with no reply. The booking link (config.json `book_call_url`) goes only into a reply
   to someone who answered.
-- How many: per mailbox, 5 a day the first week, 5 more each week, at most 20 (first emails and follow-ups
-  together). Weekdays only. Kept low because these mailboxes share coupondonation.com with the site's sign-in codes.
+- How many: per mailbox, 5 a day the first week, 5 more each week, at most 30 (founder, Dec 10, 2026; was 20),
+  first emails and follow-ups together. Weekdays only. Kept low because these mailboxes share coupondonation.com with
+  the site's sign-in codes.
+- Grow only while it lands in Primary (founder, Dec 10, 2026): a mailbox steps up only while its newest test copy
+  is in Primary. A copy in Promotions or Updates holds it one step back; spam or missing drops it to 5 a day; over 1%
+  bounces in 14 days (once 50 are sent) holds it one step back. The plan's notes say when a mailbox is held and why.
 - Warm-up check: each mailbox sends one copy of its first email of the day to one of the founder's own Gmail inboxes
   (`team.seed_inboxes`, a different one each day) and step 3b records where it landed. Spam or missing in 2 of the
   last 3 checks pauses that mailbox. Dec 8, 2026 test from harshit.agrawal@: 3 of 3 in Primary.
