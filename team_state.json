@@ -183,7 +183,8 @@
 },
 "followups": {},
 "replied": {
-"secretarybeaumontsda@gmail.com": "2026-12-09"
+"secretarybeaumontsda@gmail.com": "2026-12-09",
+"info@themissionchurch.net": "2026-12-10"
 },
 "bounced": {
 "connect@mybeacon.church": {
@@ -194,7 +195,68 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {},
+"pending": {
+"first:4db18c5e8940": {
+"date": "2026-12-10",
+"to": "office@cpnaz.com",
+"sender": "harshit",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:db4a43ab8fb3": {
+"date": "2026-12-10",
+"to": "crusadersccc@yahoo.com",
+"sender": "hello",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:4c1f60ebd837": {
+"date": "2026-12-10",
+"to": "office@allsaintsvista.org",
+"sender": "harshit",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:bcbaf4611ba3": {
+"date": "2026-12-10",
+"to": "office@calvaryfaithcenter.org",
+"sender": "hello",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:6d75b9215788": {
+"date": "2026-12-10",
+"to": "breakthroughkerman@gmail.com",
+"sender": "harshit",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:3ecd7308eade": {
+"date": "2026-12-10",
+"to": "orovilleumc45@gmail.com",
+"sender": "hello",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:610f7e1552f4": {
+"date": "2026-12-10",
+"to": "admin@stphilipchurch.com",
+"sender": "harshit",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:104e7704a6b7": {
+"date": "2026-12-10",
+"to": "uccpetaluma@gmail.com",
+"sender": "hello",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:1464708f102a": {
+"date": "2026-12-10",
+"to": "amazinggracecorona@gmail.com",
+"sender": "harshit",
+"at": "2026-12-10T18:24:26+00:00"
+},
+"first:355593dead12": {
+"date": "2026-12-10",
+"to": "contact@fbcripon.com",
+"sender": "hello",
+"at": "2026-12-10T18:24:26+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -221,8 +283,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-09",
-"hello": "2026-12-09"
+"harshit": "2026-12-10",
+"hello": "2026-12-10"
 },
 "placement": [
 {
