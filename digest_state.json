@@ -1553,23 +1553,33 @@
 "resend:ff693a8b6a02",
 "resend:ff8cc5b03861",
 "team_first:08dab9016565",
+"team_first:104e7704a6b7",
+"team_first:1464708f102a",
 "team_first:1bb16492efa8",
 "team_first:341850a2b80e",
+"team_first:355593dead12",
 "team_first:3909892f0970",
+"team_first:3ecd7308eade",
 "team_first:40f3143135f7",
 "team_first:44ad4e11bb37",
 "team_first:4724c07e9f5e",
+"team_first:4c1f60ebd837",
+"team_first:4db18c5e8940",
+"team_first:610f7e1552f4",
+"team_first:6d75b9215788",
 "team_first:71ba042adbfb",
 "team_first:83f43b2017c5",
 "team_first:84627e3d39c7",
 "team_first:9de22a06a0fd",
 "team_first:ae0796b80917",
 "team_first:ae0a2af9530b",
+"team_first:bcbaf4611ba3",
 "team_first:bdd99d2518c9",
 "team_first:c08875936c6c",
 "team_first:c43823c946de",
 "team_first:c5e21f8cde4a",
 "team_first:ce0f92fda16f",
+"team_first:db4a43ab8fb3",
 "team_first:e04ec9c6cabe",
 "team_first:e423836264de"
 ],
@@ -1738,6 +1748,11 @@
 "date": "2026-12-09",
 "churches": 10,
 "resend_id": "01a25b4e-ec03-764d-81c4-7adf7daf5c5c"
+},
+{
+"date": "2026-12-10",
+"churches": 10,
+"resend_id": "01a26135-7cff-7d27-8c96-c3d1a0401a00"
 }
 ]
 }
