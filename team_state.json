@@ -179,6 +179,96 @@
 "sender": "hello",
 "subject": "Question about Cambria Community Presbyterian",
 "message_id": "1796828129909119300"
+},
+"4db18c5e8940": {
+"email": "office@cpnaz.com",
+"name": "Connecting Point Church of the Nazarene",
+"county": "Stanislaus",
+"date": "2026-12-10",
+"sender": "harshit",
+"subject": "Question about Connecting Point Church of the Nazarene",
+"message_id": "1796927088898130200"
+},
+"db4a43ab8fb3": {
+"email": "crusadersccc@yahoo.com",
+"name": "Crusaders Christian Community Church",
+"county": "Los Angeles",
+"date": "2026-12-10",
+"sender": "hello",
+"subject": "Question about Crusaders Christian Community Church",
+"message_id": "1796927088932119300"
+},
+"4c1f60ebd837": {
+"email": "office@allsaintsvista.org",
+"name": "All Saints Episcopal Church",
+"county": "San Diego",
+"date": "2026-12-10",
+"sender": "harshit",
+"subject": "Question about All Saints Episcopal Church",
+"message_id": "1796927088927119300"
+},
+"bcbaf4611ba3": {
+"email": "office@calvaryfaithcenter.org",
+"name": "Calvary Faith Center",
+"county": "San Bernardino",
+"date": "2026-12-10",
+"sender": "hello",
+"subject": "Question about Calvary Faith Center",
+"message_id": "1796927088935130300"
+},
+"6d75b9215788": {
+"email": "breakthroughkerman@gmail.com",
+"name": "Breakthrough Church of Kerman",
+"county": "Fresno",
+"date": "2026-12-10",
+"sender": "harshit",
+"subject": "Question about Breakthrough Church of Kerman",
+"message_id": "1796927090140119300"
+},
+"3ecd7308eade": {
+"email": "orovilleumc45@gmail.com",
+"name": "First United Methodist Church of Oroville",
+"county": "Butte",
+"date": "2026-12-10",
+"sender": "hello",
+"subject": "Question about First United Methodist Church of Oroville",
+"message_id": "1796927110568119300"
+},
+"610f7e1552f4": {
+"email": "admin@stphilipchurch.com",
+"name": "St. Philip Church",
+"county": "Alameda",
+"date": "2026-12-10",
+"sender": "harshit",
+"subject": "Question about St. Philip Church",
+"message_id": "1796927110577119300"
+},
+"104e7704a6b7": {
+"email": "uccpetaluma@gmail.com",
+"name": "UCC Petaluma",
+"county": "Sonoma",
+"date": "2026-12-10",
+"sender": "hello",
+"subject": "Question about UCC Petaluma",
+"message_id": "1796927110721108000"
+},
+"1464708f102a": {
+"email": "amazinggracecorona@gmail.com",
+"name": "Amazing Grace Lutheran Church",
+"county": "Riverside",
+"date": "2026-12-10",
+"sender": "harshit",
+"subject": "Question about Amazing Grace Lutheran Church",
+"message_id": "1796927110654130100"
+},
+"355593dead12": {
+"email": "contact@fbcripon.com",
+"name": "FBC Ripon",
+"county": "San Joaquin",
+"date": "2026-12-10",
+"sender": "hello",
+"subject": "Question about FBC Ripon",
+"message_id": "1796927111889108000"
 }
 },
 "followups": {},
@@ -195,68 +285,7 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {
-"first:4db18c5e8940": {
-"date": "2026-12-10",
-"to": "office@cpnaz.com",
-"sender": "harshit",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:db4a43ab8fb3": {
-"date": "2026-12-10",
-"to": "crusadersccc@yahoo.com",
-"sender": "hello",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:4c1f60ebd837": {
-"date": "2026-12-10",
-"to": "office@allsaintsvista.org",
-"sender": "harshit",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:bcbaf4611ba3": {
-"date": "2026-12-10",
-"to": "office@calvaryfaithcenter.org",
-"sender": "hello",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:6d75b9215788": {
-"date": "2026-12-10",
-"to": "breakthroughkerman@gmail.com",
-"sender": "harshit",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:3ecd7308eade": {
-"date": "2026-12-10",
-"to": "orovilleumc45@gmail.com",
-"sender": "hello",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:610f7e1552f4": {
-"date": "2026-12-10",
-"to": "admin@stphilipchurch.com",
-"sender": "harshit",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:104e7704a6b7": {
-"date": "2026-12-10",
-"to": "uccpetaluma@gmail.com",
-"sender": "hello",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:1464708f102a": {
-"date": "2026-12-10",
-"to": "amazinggracecorona@gmail.com",
-"sender": "harshit",
-"at": "2026-12-10T18:24:26+00:00"
-},
-"first:355593dead12": {
-"date": "2026-12-10",
-"to": "contact@fbcripon.com",
-"sender": "hello",
-"at": "2026-12-10T18:24:26+00:00"
-}
-},
+"pending": {},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -277,6 +306,12 @@
 },
 {
 "date": "2026-12-09",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-10",
 "sent": 10,
 "failed": 0,
 "unknown": 0
@@ -319,6 +354,18 @@
 },
 {
 "date": "2026-12-09",
+"sender": "hello",
+"seed": "harshupm789@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-10",
+"sender": "harshit",
+"seed": "jack.coupondonation@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-10",
 "sender": "hello",
 "seed": "harshupm789@gmail.com",
 "where": "primary"
