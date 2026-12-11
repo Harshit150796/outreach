@@ -6,7 +6,7 @@ Zoho hello@. support@ is kept for the site's own emails and is never used here.
 
 `team.py` decides who gets what; the scheduled Claude session only carries the emails to Zoho through Composio and
 writes back what happened. Never change the wording or recipients by hand: the wording in `team.py` was approved
-by the founder on Dec 8, 2026, and any change needs a new approval.
+by the founder on Dec 11, 2026, and any change needs a new approval.
 
 - Senders (config.json → `team.senders`): harshit.agrawal@coupondonation.com (Composio `zoho_mail_pekin-benu`) and
   hello@coupondonation.com (Composio `zoho_mail_ungot-snail`, renamed in Zoho to show "Harshit Agrawal" on Dec 8,
@@ -14,9 +14,10 @@ by the founder on Dec 8, 2026, and any change needs a new approval.
   Srikanth's mailbox is not used (founder, Dec 8, 2026).
 - Who: never-emailed churches whose address is shown on the church's own website (`web_checks.json` verdict
   "shown"), the safer addresses first. Spanish-language churches wait until a Spanish wording is approved.
-- What: one plain-text email (about 60 words, no links, images or tracking, one easy question) and one follow-up in
-  the same thread after 4 days with no reply. The booking link (config.json `book_call_url`) goes only into a reply
-  to someone who answered.
+- What: one first email, sent as HTML (founder, Dec 11, 2026; was plain text with no links): a hook, about 80
+  words, two links ("book a 30-minute call" to config.json `book_call_url`, "see how CouponDonation works" to
+  coupondonation.com), no images or tracking, one easy question. One plain-text follow-up in the same thread after
+  4 days with no reply. The wording lives in `team.py`; any change needs the founder's approval.
 - How many: per mailbox, 5 a day the first week, 5 more each week, at most 30 (founder, Dec 10, 2026; was 20),
   first emails and follow-ups together. Weekdays only. Kept low because these mailboxes share coupondonation.com with
   the site's sign-in codes.

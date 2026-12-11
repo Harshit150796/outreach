@@ -17,7 +17,8 @@ site's own emails and is never used here.
 
 This script never sends anything itself; the weekday scheduled Claude session carries the plan to Zoho through
 Composio (TEAM_RUNBOOK.md). Rules (founder, Dec 8, 2026):
-  - plain text, 50-90 words, no links, images or tracking, one easy question; the booking link only in a reply
+  - first email: HTML, about 80 words, two links (booking, website), no images or tracking, one easy question
+    (founder, Dec 11, 2026; was plain text with no links); the follow-up stays plain text
   - only churches whose address is shown on the church's own website, never emailed before by any sender
   - warm-up per mailbox: 5 a day the first week, +5 each week, at most 20 (first emails and follow-ups together);
     lower than a separate domain would allow, because these mailboxes share coupondonation.com with sign-in codes
@@ -40,18 +41,18 @@ BOUNCE_SUBJ = re.compile(r"(undeliver|delivery status|delivery (has )?failed|fai
 EMAIL_RE = re.compile(r"[\w.!#$%&'*+/=?^`{|}~-]+@[\w-]+(?:\.[\w-]+)+")
 FREE = run.FREE_MAIL | {"comcast.net", "sbcglobal.net", "att.net", "verizon.net", "aol.com", "msn.com", "cox.net"}
 
-# Wording approved by the founder on Dec 8, 2026. Don't change it without a new approval.
+# Wording approved by the founder on Dec 11, 2026 (replaces the Dec 8 plain-text wording at his request): a hook,
+# then two links, sent as HTML (Zoho mailFormat "html"). Don't change it without a new approval. It says "I started
+# CouponDonation" and "Founder", so it fits only senders who are Harshit (both current mailboxes are).
 FIRST_SUBJECT = "Question about {church}"
-FIRST_BODY = """{hello}
-
-I'm {first}, with CouponDonation. Families post what they need on our site (food, groceries, travel or health costs), and people help with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.
-
-Does {church} help local families with food or other basics? If so, would a short overview be useful?
-
-{full}
-CouponDonation
-{addr}
-Reply "no thanks" and I won't write again."""
+SITE_URL = "https://www.coupondonation.com"
+FIRST_BODY = """<div style="font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;">
+<p>{hello}</p>
+<p>Families often come to churches like {church} needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>
+<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>
+<p>Would a short call be useful? You can <a href="{book}">book a 30-minute call</a> or <a href="{site}">see how CouponDonation works</a>.</p>
+<p>{full}<br>Founder, CouponDonation<br>{addr}<br>Reply "no thanks" and I won't write again.</p>
+</div>"""
 FOLLOWUP_BODY = """{hello}
 
 Bringing this back up in case it got buried. Would a short overview be useful for {church}? A one-word reply is fine.
@@ -106,7 +107,9 @@ def greeting(q):
 def first_text(q, snd):
     church = run.clean_name(q["name"])
     subj = FIRST_SUBJECT.format(church=church)
-    body = FIRST_BODY.format(hello=greeting(q), first=snd["first"], full=snd["name"], church=church, addr=ADDR)
+    e = run.esc
+    body = FIRST_BODY.format(hello=e(greeting(q)), full=e(snd["name"]), church=e(church), addr=e(ADDR),
+                             book=e(run.CFG["book_call_url"]), site=SITE_URL)
     return subj, body
 
 
@@ -310,7 +313,7 @@ def cmd_plan(a):
             res["items"].append({"key": f"first:{q['id']}", "sender": s["key"], "to": q["email"], "subject": subj,
                                  "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL", "account": s["composio_account"],
                                  "args": {"accountId": s["account_id"], "region": s.get("region", "in"), "fromAddress": sender_from(s),
-                                          "toAddress": q["email"], "subject": subj, "content": body, "mailFormat": "plaintext"}})
+                                          "toAddress": q["email"], "subject": subj, "content": body, "mailFormat": "html"}})
             room[s["key"]] -= 1
             if room[s["key"]] <= 0:
                 active.remove(s)
@@ -453,9 +456,10 @@ def cmd_test(a):
         subj, body = "Re: " + first_text(q, s)[0], followup_text(q, s)
     print(json.dumps({"tool_slug": "ZOHO_MAIL_MESSAGES_SEND_EMAIL", "account": s.get("composio_account"),
                       "arguments": {"accountId": s.get("account_id"), "region": s.get("region", "in"), "fromAddress": sender_from(s),
-                                    "toAddress": a.to, "subject": "[TEST] " + subj, "content": body, "mailFormat": "plaintext"}},
+                                    "toAddress": a.to, "subject": "[TEST] " + subj, "content": body, "mailFormat": "html" if a.kind == "first" else "plaintext"}},
                      ensure_ascii=False, indent=1))
-    words = len(re.findall(r"[A-Za-z0-9'’-]+", body.split("\n\n" + s["name"])[0]))
+    plain = re.sub(r"<[^>]+>", " ", body)
+    words = len(re.findall(r"[A-Za-z0-9'’-]+", plain.split(s["name"])[0] if a.kind == "first" else body.split("\n\n" + s["name"])[0]))
     print(f"\n{words} words before the signature", file=sys.stderr)
 
 
