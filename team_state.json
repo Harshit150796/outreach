@@ -285,7 +285,68 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {},
+"pending": {
+"first:f0a65c4391c4": {
+"date": "2026-12-11",
+"to": "pastor@polodi.org",
+"sender": "harshit",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:2ab966f3f677": {
+"date": "2026-12-11",
+"to": "info@mbccag.org",
+"sender": "hello",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:e35c78c1888a": {
+"date": "2026-12-11",
+"to": "info@mercyhillchurch.org",
+"sender": "harshit",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:20cf03d6cc2f": {
+"date": "2026-12-11",
+"to": "info@sovereignway.org",
+"sender": "hello",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:4b72c6987c89": {
+"date": "2026-12-11",
+"to": "cornerstoneofthevalley@gmail.com",
+"sender": "harshit",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:7ad25764133c": {
+"date": "2026-12-11",
+"to": "office@bethanyfresno.com",
+"sender": "hello",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:aa9afd10ee3a": {
+"date": "2026-12-11",
+"to": "office@collegeheights.us",
+"sender": "harshit",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:d336fc454c9d": {
+"date": "2026-12-11",
+"to": "firstpresc@gmail.com",
+"sender": "hello",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:dc6a7117f355": {
+"date": "2026-12-11",
+"to": "hello@southbaycommunitychurch.com",
+"sender": "harshit",
+"at": "2026-12-11T18:24:21+00:00"
+},
+"first:6ab93938aefb": {
+"date": "2026-12-11",
+"to": "agapechristianfs5@gmail.com",
+"sender": "hello",
+"at": "2026-12-11T18:24:21+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -318,8 +379,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-10",
-"hello": "2026-12-10"
+"harshit": "2026-12-11",
+"hello": "2026-12-11"
 },
 "placement": [
 {
