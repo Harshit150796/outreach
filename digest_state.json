@@ -1556,6 +1556,8 @@
 "team_first:104e7704a6b7",
 "team_first:1464708f102a",
 "team_first:1bb16492efa8",
+"team_first:20cf03d6cc2f",
+"team_first:2ab966f3f677",
 "team_first:341850a2b80e",
 "team_first:355593dead12",
 "team_first:3909892f0970",
@@ -1563,14 +1565,18 @@
 "team_first:40f3143135f7",
 "team_first:44ad4e11bb37",
 "team_first:4724c07e9f5e",
+"team_first:4b72c6987c89",
 "team_first:4c1f60ebd837",
 "team_first:4db18c5e8940",
 "team_first:610f7e1552f4",
+"team_first:6ab93938aefb",
 "team_first:6d75b9215788",
 "team_first:71ba042adbfb",
+"team_first:7ad25764133c",
 "team_first:83f43b2017c5",
 "team_first:84627e3d39c7",
 "team_first:9de22a06a0fd",
+"team_first:aa9afd10ee3a",
 "team_first:ae0796b80917",
 "team_first:ae0a2af9530b",
 "team_first:bcbaf4611ba3",
@@ -1579,9 +1585,13 @@
 "team_first:c43823c946de",
 "team_first:c5e21f8cde4a",
 "team_first:ce0f92fda16f",
+"team_first:d336fc454c9d",
 "team_first:db4a43ab8fb3",
+"team_first:dc6a7117f355",
 "team_first:e04ec9c6cabe",
-"team_first:e423836264de"
+"team_first:e35c78c1888a",
+"team_first:e423836264de",
+"team_first:f0a65c4391c4"
 ],
 "sent": [
 {
@@ -1753,6 +1763,11 @@
 "date": "2026-12-10",
 "churches": 10,
 "resend_id": "01a26135-7cff-7d27-8c96-c3d1a0401a00"
+},
+{
+"date": "2026-12-11",
+"churches": 10,
+"resend_id": "01a2665a-d9a0-7c2d-8123-b9d4eef2f8e6"
 }
 ]
 }
