@@ -269,6 +269,96 @@
 "sender": "hello",
 "subject": "Question about FBC Ripon",
 "message_id": "1796927111889108000"
+},
+"f0a65c4391c4": {
+"email": "pastor@polodi.org",
+"name": "The Pentecostals of Lodi",
+"county": "San Joaquin",
+"date": "2026-12-11",
+"sender": "harshit",
+"subject": "Question about The Pentecostals of Lodi",
+"message_id": "1797013494965130200"
+},
+"2ab966f3f677": {
+"email": "info@mbccag.org",
+"name": "Monterey Bay Christian Center",
+"county": "Monterey",
+"date": "2026-12-11",
+"sender": "hello",
+"subject": "Question about Monterey Bay Christian Center",
+"message_id": "1797013494940108000"
+},
+"e35c78c1888a": {
+"email": "info@mercyhillchurch.org",
+"name": "Mercy Hill Church",
+"county": "Santa Clara",
+"date": "2026-12-11",
+"sender": "harshit",
+"subject": "Question about Mercy Hill Church",
+"message_id": "1797013494931130100"
+},
+"20cf03d6cc2f": {
+"email": "info@sovereignway.org",
+"name": "Sovereign Way Christian Church",
+"county": "San Bernardino",
+"date": "2026-12-11",
+"sender": "hello",
+"subject": "Question about Sovereign Way Christian Church",
+"message_id": "1797013494939108000"
+},
+"4b72c6987c89": {
+"email": "cornerstoneofthevalley@gmail.com",
+"name": "Cornerstone Bible Church of the Valley",
+"county": "Riverside",
+"date": "2026-12-11",
+"sender": "harshit",
+"subject": "Question about Cornerstone Bible Church of the Valley",
+"message_id": "1797013496254119300"
+},
+"7ad25764133c": {
+"email": "office@bethanyfresno.com",
+"name": "Bethany Church",
+"county": "Fresno",
+"date": "2026-12-11",
+"sender": "hello",
+"subject": "Question about Bethany Church",
+"message_id": "1797013535902130200"
+},
+"aa9afd10ee3a": {
+"email": "office@collegeheights.us",
+"name": "College Heights Church",
+"county": "San Mateo",
+"date": "2026-12-11",
+"sender": "harshit",
+"subject": "Question about College Heights Church",
+"message_id": "1797013535908119300"
+},
+"d336fc454c9d": {
+"email": "firstpresc@gmail.com",
+"name": "Cornerstone Community Church",
+"county": "Inyo",
+"date": "2026-12-11",
+"sender": "hello",
+"subject": "Question about Cornerstone Community Church",
+"message_id": "1797013535926108000"
+},
+"dc6a7117f355": {
+"email": "hello@southbaycommunitychurch.com",
+"name": "South Bay Community Church",
+"county": "Los Angeles",
+"date": "2026-12-11",
+"sender": "harshit",
+"subject": "Question about South Bay Community Church",
+"message_id": "1797013535890119300"
+},
+"6ab93938aefb": {
+"email": "agapechristianfs5@gmail.com",
+"name": "Agape Christian Fellowship",
+"county": "San Bernardino",
+"date": "2026-12-11",
+"sender": "hello",
+"subject": "Question about Agape Christian Fellowship",
+"message_id": "1797013537037130100"
 }
 },
 "followups": {},
@@ -285,68 +375,7 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {
-"first:f0a65c4391c4": {
-"date": "2026-12-11",
-"to": "pastor@polodi.org",
-"sender": "harshit",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:2ab966f3f677": {
-"date": "2026-12-11",
-"to": "info@mbccag.org",
-"sender": "hello",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:e35c78c1888a": {
-"date": "2026-12-11",
-"to": "info@mercyhillchurch.org",
-"sender": "harshit",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:20cf03d6cc2f": {
-"date": "2026-12-11",
-"to": "info@sovereignway.org",
-"sender": "hello",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:4b72c6987c89": {
-"date": "2026-12-11",
-"to": "cornerstoneofthevalley@gmail.com",
-"sender": "harshit",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:7ad25764133c": {
-"date": "2026-12-11",
-"to": "office@bethanyfresno.com",
-"sender": "hello",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:aa9afd10ee3a": {
-"date": "2026-12-11",
-"to": "office@collegeheights.us",
-"sender": "harshit",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:d336fc454c9d": {
-"date": "2026-12-11",
-"to": "firstpresc@gmail.com",
-"sender": "hello",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:dc6a7117f355": {
-"date": "2026-12-11",
-"to": "hello@southbaycommunitychurch.com",
-"sender": "harshit",
-"at": "2026-12-11T18:24:21+00:00"
-},
-"first:6ab93938aefb": {
-"date": "2026-12-11",
-"to": "agapechristianfs5@gmail.com",
-"sender": "hello",
-"at": "2026-12-11T18:24:21+00:00"
-}
-},
+"pending": {},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -373,6 +402,12 @@
 },
 {
 "date": "2026-12-10",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-11",
 "sent": 10,
 "failed": 0,
 "unknown": 0
