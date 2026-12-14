@@ -1591,7 +1591,17 @@
 "team_first:e04ec9c6cabe",
 "team_first:e35c78c1888a",
 "team_first:e423836264de",
-"team_first:f0a65c4391c4"
+"team_first:f0a65c4391c4",
+"team_fu:08dab9016565",
+"team_fu:341850a2b80e",
+"team_fu:3909892f0970",
+"team_fu:44ad4e11bb37",
+"team_fu:4724c07e9f5e",
+"team_fu:71ba042adbfb",
+"team_fu:c08875936c6c",
+"team_fu:c43823c946de",
+"team_fu:e04ec9c6cabe",
+"team_fu:e423836264de"
 ],
 "sent": [
 {
@@ -1768,6 +1778,11 @@
 "date": "2026-12-11",
 "churches": 10,
 "resend_id": "01a2665a-d9a0-7c2d-8123-b9d4eef2f8e6"
+},
+{
+"date": "2026-12-14",
+"churches": 10,
+"resend_id": "01a275cd-8f5f-7b4e-8198-76183a6c9330"
 }
 ]
 }
