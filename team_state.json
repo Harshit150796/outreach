@@ -375,7 +375,68 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {},
+"pending": {
+"fu:c43823c946de": {
+"date": "2026-12-14",
+"to": "connect@424.church",
+"sender": "harshit",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:3909892f0970": {
+"date": "2026-12-14",
+"to": "info@bonitaadventist.org",
+"sender": "harshit",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:08dab9016565": {
+"date": "2026-12-14",
+"to": "stpaulfullerton@gmail.com",
+"sender": "harshit",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:c08875936c6c": {
+"date": "2026-12-14",
+"to": "info@realitysf.com",
+"sender": "harshit",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:e04ec9c6cabe": {
+"date": "2026-12-14",
+"to": "office@fpcmonterey.org",
+"sender": "harshit",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:4724c07e9f5e": {
+"date": "2026-12-14",
+"to": "info@oakave.org",
+"sender": "hello",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:44ad4e11bb37": {
+"date": "2026-12-14",
+"to": "info@solachurch.life",
+"sender": "hello",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:e423836264de": {
+"date": "2026-12-14",
+"to": "churchoffice@trinityorange.org",
+"sender": "hello",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:341850a2b80e": {
+"date": "2026-12-14",
+"to": "visitridgeview@gmail.com",
+"sender": "hello",
+"at": "2026-12-14T18:24:26+00:00"
+},
+"fu:71ba042adbfb": {
+"date": "2026-12-14",
+"to": "info@nlclahabra.com",
+"sender": "hello",
+"at": "2026-12-14T18:24:26+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -414,8 +475,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-11",
-"hello": "2026-12-11"
+"harshit": "2026-12-14",
+"hello": "2026-12-14"
 },
 "placement": [
 {
