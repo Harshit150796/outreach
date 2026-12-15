@@ -1,180 +1,265 @@
 {
-"date": "2026-12-14",
+"date": "2026-12-15",
 "items": [
 {
-"key": "fu:c43823c946de",
+"key": "fu:ae0a2af9530b",
 "sender": "harshit",
-"to": "connect@424.church",
+"to": "office@hilltopsd.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1796750896518119300",
+"messageId": "1796828102990130301",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "connect@424.church",
-"subject": "Re: Question about 424 Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for 424 Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@hilltopsd.com",
+"subject": "Re: Question about Hilltop Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Hilltop Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:3909892f0970",
+"key": "fu:83f43b2017c5",
 "sender": "harshit",
-"to": "info@bonitaadventist.org",
+"to": "hello@connectionpointchurch.faith",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1796750896573130100",
+"messageId": "1796828102990130300",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "info@bonitaadventist.org",
-"subject": "Re: Question about Bonita Valley Seventh-day Adventist Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Bonita Valley Seventh-day Adventist Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "hello@connectionpointchurch.faith",
+"subject": "Re: Question about Connection Point Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Connection Point Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:08dab9016565",
+"key": "fu:40f3143135f7",
 "sender": "harshit",
-"to": "stpaulfullerton@gmail.com",
+"to": "centerchurchteam@gmail.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1796750896460130200",
+"messageId": "1796828105241119300",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "stpaulfullerton@gmail.com",
-"subject": "Re: Question about St Paul Lutheran Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for St Paul Lutheran Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "centerchurchteam@gmail.com",
+"subject": "Re: Question about Center Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Center Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:c08875936c6c",
+"key": "fu:c5e21f8cde4a",
 "sender": "harshit",
-"to": "info@realitysf.com",
+"to": "epic.info@gmail.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1796750896573130101",
+"messageId": "1796828127758130100",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "info@realitysf.com",
-"subject": "Re: Question about Reality SF",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Reality SF? A one-word reply is fine.\n\nHarshit",
+"toAddress": "epic.info@gmail.com",
+"subject": "Re: Question about Epic Church Of Hanford",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Epic Church Of Hanford? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:e04ec9c6cabe",
+"key": "fu:4db18c5e8940",
 "sender": "harshit",
-"to": "office@fpcmonterey.org",
+"to": "office@cpnaz.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1796750897654119300",
+"messageId": "1796927088898130200",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "office@fpcmonterey.org",
-"subject": "Re: Question about First Presbyterian Church of Monterey",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for First Presbyterian Church of Monterey? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@cpnaz.com",
+"subject": "Re: Question about Connecting Point Church of the Nazarene",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Connecting Point Church of the Nazarene? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:4724c07e9f5e",
+"key": "fu:ce0f92fda16f",
 "sender": "hello",
-"to": "info@oakave.org",
+"to": "office@hopechristianchurch.net",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
-"messageId": "1796761369722130300",
+"messageId": "1796828127709130200",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "info@oakave.org",
-"subject": "Re: Question about Oak Avenue Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Oak Avenue Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@hopechristianchurch.net",
+"subject": "Re: Question about Hope Christian Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Hope Christian Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:44ad4e11bb37",
+"key": "fu:bdd99d2518c9",
 "sender": "hello",
-"to": "info@solachurch.life",
+"to": "info@thecollide.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
-"messageId": "1796761369735130200",
+"messageId": "1796828127728130100",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "info@solachurch.life",
-"subject": "Re: Question about Sola Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Sola Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "info@thecollide.com",
+"subject": "Re: Question about Collide City Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Collide City Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:e423836264de",
+"key": "fu:9de22a06a0fd",
 "sender": "hello",
-"to": "churchoffice@trinityorange.org",
+"to": "office@cambriapres.org",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
-"messageId": "1796761371350108000",
+"messageId": "1796828129909119300",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "churchoffice@trinityorange.org",
-"subject": "Re: Question about Trinity Episcopal Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Trinity Episcopal Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@cambriapres.org",
+"subject": "Re: Question about Cambria Community Presbyterian",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Cambria Community Presbyterian? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:341850a2b80e",
+"key": "fu:db4a43ab8fb3",
 "sender": "hello",
-"to": "visitridgeview@gmail.com",
+"to": "crusadersccc@yahoo.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
-"messageId": "1796828103007130200",
+"messageId": "1796927088932119300",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "visitridgeview@gmail.com",
-"subject": "Re: Question about Ridgeview Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Ridgeview Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "crusadersccc@yahoo.com",
+"subject": "Re: Question about Crusaders Christian Community Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Crusaders Christian Community Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:71ba042adbfb",
+"key": "fu:bcbaf4611ba3",
 "sender": "hello",
-"to": "info@nlclahabra.com",
+"to": "office@calvaryfaithcenter.org",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_ungot-snail",
 "args": {
 "accountId": "5347274000000002002",
 "region": "in",
-"messageId": "1796828102998130300",
+"messageId": "1796927088935130300",
 "fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "info@nlclahabra.com",
-"subject": "Re: Question about New Life Church of La Habra",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for New Life Church of La Habra? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@calvaryfaithcenter.org",
+"subject": "Re: Question about Calvary Faith Center",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Calvary Faith Center? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "fu:3ecd7308eade",
+"sender": "hello",
+"to": "orovilleumc45@gmail.com",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"messageId": "1796927110568119300",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "orovilleumc45@gmail.com",
+"subject": "Re: Question about First United Methodist Church of Oroville",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for First United Methodist Church of Oroville? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "fu:104e7704a6b7",
+"sender": "hello",
+"to": "uccpetaluma@gmail.com",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"messageId": "1796927110721108000",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "uccpetaluma@gmail.com",
+"subject": "Re: Question about UCC Petaluma",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for UCC Petaluma? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "fu:355593dead12",
+"sender": "hello",
+"to": "contact@fbcripon.com",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"messageId": "1796927111889108000",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "contact@fbcripon.com",
+"subject": "Re: Question about FBC Ripon",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for FBC Ripon? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "fu:2ab966f3f677",
+"sender": "hello",
+"to": "info@mbccag.org",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"messageId": "1797013494940108000",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "info@mbccag.org",
+"subject": "Re: Question about Monterey Bay Christian Center",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Monterey Bay Christian Center? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
+}
+},
+{
+"key": "fu:20cf03d6cc2f",
+"sender": "hello",
+"to": "info@sovereignway.org",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
+"account": "zoho_mail_ungot-snail",
+"args": {
+"accountId": "5347274000000002002",
+"region": "in",
+"messageId": "1797013494939108000",
+"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
+"toAddress": "info@sovereignway.org",
+"subject": "Re: Question about Sovereign Way Christian Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Sovereign Way Christian Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 }
 ],
 "notes": [
-"harshit: cap 5 today, 0 first emails, 5 follow-ups. Held below its warm-up level (5) because the last test copy was spam.",
-"hello: cap 5 today, 0 first emails, 5 follow-ups.",
+"harshit: cap 5 today, 0 first emails, 5 follow-ups. Held below its warm-up level (10) because the last test copy was spam.",
+"hello: cap 10 today, 0 first emails, 10 follow-ups.",
 "3240 website-confirmed churches still waiting after today."
 ]
 }

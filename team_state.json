@@ -436,7 +436,98 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {},
+"pending": {
+"fu:ae0a2af9530b": {
+"date": "2026-12-15",
+"to": "office@hilltopsd.com",
+"sender": "harshit",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:83f43b2017c5": {
+"date": "2026-12-15",
+"to": "hello@connectionpointchurch.faith",
+"sender": "harshit",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:40f3143135f7": {
+"date": "2026-12-15",
+"to": "centerchurchteam@gmail.com",
+"sender": "harshit",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:c5e21f8cde4a": {
+"date": "2026-12-15",
+"to": "epic.info@gmail.com",
+"sender": "harshit",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:4db18c5e8940": {
+"date": "2026-12-15",
+"to": "office@cpnaz.com",
+"sender": "harshit",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:ce0f92fda16f": {
+"date": "2026-12-15",
+"to": "office@hopechristianchurch.net",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:bdd99d2518c9": {
+"date": "2026-12-15",
+"to": "info@thecollide.com",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:9de22a06a0fd": {
+"date": "2026-12-15",
+"to": "office@cambriapres.org",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:db4a43ab8fb3": {
+"date": "2026-12-15",
+"to": "crusadersccc@yahoo.com",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:bcbaf4611ba3": {
+"date": "2026-12-15",
+"to": "office@calvaryfaithcenter.org",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:3ecd7308eade": {
+"date": "2026-12-15",
+"to": "orovilleumc45@gmail.com",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:104e7704a6b7": {
+"date": "2026-12-15",
+"to": "uccpetaluma@gmail.com",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:355593dead12": {
+"date": "2026-12-15",
+"to": "contact@fbcripon.com",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:2ab966f3f677": {
+"date": "2026-12-15",
+"to": "info@mbccag.org",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+},
+"fu:20cf03d6cc2f": {
+"date": "2026-12-15",
+"to": "info@sovereignway.org",
+"sender": "hello",
+"at": "2026-12-15T18:24:01+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -481,8 +572,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-14",
-"hello": "2026-12-14"
+"harshit": "2026-12-15",
+"hello": "2026-12-15"
 },
 "placement": [
 {
