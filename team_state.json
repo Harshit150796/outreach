@@ -421,6 +421,96 @@
 "date": "2026-12-14",
 "sender": "hello",
 "message_id": "1797272715000130100"
+},
+"ae0a2af9530b": {
+"email": "office@hilltopsd.com",
+"date": "2026-12-15",
+"sender": "harshit",
+"message_id": "1797359058791130300"
+},
+"83f43b2017c5": {
+"email": "hello@connectionpointchurch.faith",
+"date": "2026-12-15",
+"sender": "harshit",
+"message_id": "1797359058792130300"
+},
+"40f3143135f7": {
+"email": "centerchurchteam@gmail.com",
+"date": "2026-12-15",
+"sender": "harshit",
+"message_id": "1797359058778119300"
+},
+"c5e21f8cde4a": {
+"email": "epic.info@gmail.com",
+"date": "2026-12-15",
+"sender": "harshit",
+"message_id": "1797359058784130200"
+},
+"4db18c5e8940": {
+"email": "office@cpnaz.com",
+"date": "2026-12-15",
+"sender": "harshit",
+"message_id": "1797359060179108000"
+},
+"ce0f92fda16f": {
+"email": "office@hopechristianchurch.net",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359074090130201"
+},
+"bdd99d2518c9": {
+"email": "info@thecollide.com",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359074114130100"
+},
+"9de22a06a0fd": {
+"email": "office@cambriapres.org",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359074090130200"
+},
+"db4a43ab8fb3": {
+"email": "crusadersccc@yahoo.com",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359074650108000"
+},
+"bcbaf4611ba3": {
+"email": "office@calvaryfaithcenter.org",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359075916119300"
+},
+"3ecd7308eade": {
+"email": "orovilleumc45@gmail.com",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359087898130100"
+},
+"104e7704a6b7": {
+"email": "uccpetaluma@gmail.com",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359087927108000"
+},
+"355593dead12": {
+"email": "contact@fbcripon.com",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359088013130300"
+},
+"2ab966f3f677": {
+"email": "info@mbccag.org",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359087927108001"
+},
+"20cf03d6cc2f": {
+"email": "info@sovereignway.org",
+"date": "2026-12-15",
+"sender": "hello",
+"message_id": "1797359089179108000"
 }
 },
 "replied": {
@@ -436,98 +526,7 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {
-"fu:ae0a2af9530b": {
-"date": "2026-12-15",
-"to": "office@hilltopsd.com",
-"sender": "harshit",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:83f43b2017c5": {
-"date": "2026-12-15",
-"to": "hello@connectionpointchurch.faith",
-"sender": "harshit",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:40f3143135f7": {
-"date": "2026-12-15",
-"to": "centerchurchteam@gmail.com",
-"sender": "harshit",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:c5e21f8cde4a": {
-"date": "2026-12-15",
-"to": "epic.info@gmail.com",
-"sender": "harshit",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:4db18c5e8940": {
-"date": "2026-12-15",
-"to": "office@cpnaz.com",
-"sender": "harshit",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:ce0f92fda16f": {
-"date": "2026-12-15",
-"to": "office@hopechristianchurch.net",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:bdd99d2518c9": {
-"date": "2026-12-15",
-"to": "info@thecollide.com",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:9de22a06a0fd": {
-"date": "2026-12-15",
-"to": "office@cambriapres.org",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:db4a43ab8fb3": {
-"date": "2026-12-15",
-"to": "crusadersccc@yahoo.com",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:bcbaf4611ba3": {
-"date": "2026-12-15",
-"to": "office@calvaryfaithcenter.org",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:3ecd7308eade": {
-"date": "2026-12-15",
-"to": "orovilleumc45@gmail.com",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:104e7704a6b7": {
-"date": "2026-12-15",
-"to": "uccpetaluma@gmail.com",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:355593dead12": {
-"date": "2026-12-15",
-"to": "contact@fbcripon.com",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:2ab966f3f677": {
-"date": "2026-12-15",
-"to": "info@mbccag.org",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-},
-"fu:20cf03d6cc2f": {
-"date": "2026-12-15",
-"to": "info@sovereignway.org",
-"sender": "hello",
-"at": "2026-12-15T18:24:01+00:00"
-}
-},
+"pending": {},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -567,6 +566,12 @@
 {
 "date": "2026-12-14",
 "sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-15",
+"sent": 15,
 "failed": 0,
 "unknown": 0
 }
