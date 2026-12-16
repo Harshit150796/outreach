@@ -526,7 +526,98 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {},
+"pending": {
+"fu:4c1f60ebd837": {
+"date": "2026-12-16",
+"to": "office@allsaintsvista.org",
+"sender": "harshit",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:6d75b9215788": {
+"date": "2026-12-16",
+"to": "breakthroughkerman@gmail.com",
+"sender": "harshit",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:610f7e1552f4": {
+"date": "2026-12-16",
+"to": "admin@stphilipchurch.com",
+"sender": "harshit",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:1464708f102a": {
+"date": "2026-12-16",
+"to": "amazinggracecorona@gmail.com",
+"sender": "harshit",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:f0a65c4391c4": {
+"date": "2026-12-16",
+"to": "pastor@polodi.org",
+"sender": "harshit",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:7ad25764133c": {
+"date": "2026-12-16",
+"to": "office@bethanyfresno.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:d336fc454c9d": {
+"date": "2026-12-16",
+"to": "firstpresc@gmail.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"fu:6ab93938aefb": {
+"date": "2026-12-16",
+"to": "agapechristianfs5@gmail.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:d25adfa560f4": {
+"date": "2026-12-16",
+"to": "cfwbc.93291@gmail.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:7af058996f38": {
+"date": "2026-12-16",
+"to": "office@mcchurch.org",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:5dca23a6a109": {
+"date": "2026-12-16",
+"to": "bryanccsd@gmail.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:b913e2113c14": {
+"date": "2026-12-16",
+"to": "info@apostleschurchsb.org",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:caa4e5d05fa5": {
+"date": "2026-12-16",
+"to": "office@wehoucc.org",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:dd243f524615": {
+"date": "2026-12-16",
+"to": "hopechurchmorenovalley@gmail.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+},
+"first:ebc6392f565a": {
+"date": "2026-12-16",
+"to": "office@pasochurch.com",
+"sender": "hello",
+"at": "2026-12-16T18:24:16+00:00"
+}
+},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -577,8 +668,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-15",
-"hello": "2026-12-15"
+"harshit": "2026-12-16",
+"hello": "2026-12-16"
 },
 "placement": [
 {
