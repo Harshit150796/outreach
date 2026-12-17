@@ -422,6 +422,60 @@
 "sender": "hello",
 "subject": "Question about Paso Robles Community Church",
 "message_id": "1797445517340130100"
+},
+"fd6e38390f72": {
+"email": "petermykim@gmail.com",
+"name": "Young Nak Seamen's Church",
+"county": "Los Angeles",
+"date": "2026-12-17",
+"sender": "harshit",
+"subject": "Question about Young Nak Seamen's Church",
+"message_id": "1797532193358119300"
+},
+"3699873fecc1": {
+"email": "info@southlandssantaana.org",
+"name": "Southlands Church Santa Ana",
+"county": "Orange",
+"date": "2026-12-17",
+"sender": "hello",
+"subject": "Question about Southlands Church Santa Ana",
+"message_id": "1797532218900130301"
+},
+"f7eccdfca6c1": {
+"email": "risingstarad@hotmail.com",
+"name": "Rising Star Missionary Baptist Church",
+"county": "Fresno",
+"date": "2026-12-17",
+"sender": "hello",
+"subject": "Question about Rising Star Missionary Baptist Church",
+"message_id": "1797532218899119300"
+},
+"34b3a0892f8b": {
+"email": "hello@vinechurchmod.com",
+"name": "Vine Church Modesto",
+"county": "Stanislaus",
+"date": "2026-12-17",
+"sender": "hello",
+"subject": "Question about Vine Church Modesto",
+"message_id": "1797532218900130300"
+},
+"e699f21d6d25": {
+"email": "rlccgeneral@gmail.com",
+"name": "生命泉基督教會 River of Life Community Church",
+"county": "Los Angeles",
+"date": "2026-12-17",
+"sender": "hello",
+"subject": "Question about 生命泉基督教會 River of Life Community Church",
+"message_id": "1797532218991108000"
+},
+"49607635edf4": {
+"email": "bcc3111@gmail.com",
+"name": "Oc Beautiful Community Church",
+"county": "Orange",
+"date": "2026-12-17",
+"sender": "hello",
+"subject": "Question about Oc Beautiful Community Church",
+"message_id": "1797532220250130300"
 }
 },
 "followups": {
@@ -622,6 +676,30 @@
 "date": "2026-12-16",
 "sender": "hello",
 "message_id": "1797445493662130300"
+},
+"e35c78c1888a": {
+"email": "info@mercyhillchurch.org",
+"date": "2026-12-17",
+"sender": "harshit",
+"message_id": "1797532191969130100"
+},
+"4b72c6987c89": {
+"email": "cornerstoneofthevalley@gmail.com",
+"date": "2026-12-17",
+"sender": "harshit",
+"message_id": "1797532192093130200"
+},
+"aa9afd10ee3a": {
+"email": "office@collegeheights.us",
+"date": "2026-12-17",
+"sender": "harshit",
+"message_id": "1797532191989108000"
+},
+"dc6a7117f355": {
+"email": "hello@southbaycommunitychurch.com",
+"date": "2026-12-17",
+"sender": "harshit",
+"message_id": "1797532192157130300"
 }
 },
 "replied": {
@@ -637,68 +715,7 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com"
 ],
-"pending": {
-"fu:e35c78c1888a": {
-"date": "2026-12-17",
-"to": "info@mercyhillchurch.org",
-"sender": "harshit",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"fu:4b72c6987c89": {
-"date": "2026-12-17",
-"to": "cornerstoneofthevalley@gmail.com",
-"sender": "harshit",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"fu:aa9afd10ee3a": {
-"date": "2026-12-17",
-"to": "office@collegeheights.us",
-"sender": "harshit",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"fu:dc6a7117f355": {
-"date": "2026-12-17",
-"to": "hello@southbaycommunitychurch.com",
-"sender": "harshit",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"first:fd6e38390f72": {
-"date": "2026-12-17",
-"to": "petermykim@gmail.com",
-"sender": "harshit",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"first:3699873fecc1": {
-"date": "2026-12-17",
-"to": "info@southlandssantaana.org",
-"sender": "hello",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"first:f7eccdfca6c1": {
-"date": "2026-12-17",
-"to": "risingstarad@hotmail.com",
-"sender": "hello",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"first:34b3a0892f8b": {
-"date": "2026-12-17",
-"to": "hello@vinechurchmod.com",
-"sender": "hello",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"first:e699f21d6d25": {
-"date": "2026-12-17",
-"to": "rlccgeneral@gmail.com",
-"sender": "hello",
-"at": "2026-12-17T18:29:30+00:00"
-},
-"first:49607635edf4": {
-"date": "2026-12-17",
-"to": "bcc3111@gmail.com",
-"sender": "hello",
-"at": "2026-12-17T18:29:30+00:00"
-}
-},
+"pending": {},
 "paused": {},
 "started": {
 "harshit": "2026-12-08",
@@ -750,6 +767,12 @@
 {
 "date": "2026-12-16",
 "sent": 15,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-17",
+"sent": 10,
 "failed": 0,
 "unknown": 0
 }
@@ -824,6 +847,18 @@
 "sender": "hello",
 "seed": "harshupm789@gmail.com",
 "where": "spam"
+},
+{
+"date": "2026-12-17",
+"sender": "harshit",
+"seed": "harshupm789@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-17",
+"sender": "hello",
+"seed": "haagrawa123@gmail.com",
+"where": "primary"
 }
 ]
 }
