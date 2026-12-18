@@ -1,216 +1,198 @@
 {
-"date": "2026-12-17",
+"date": "2026-12-18",
 "items": [
 {
-"key": "fu:e35c78c1888a",
+"key": "first:500893979334",
 "sender": "harshit",
-"to": "info@mercyhillchurch.org",
-"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
-"account": "zoho_mail_pekin-benu",
-"args": {
-"accountId": "4716050000000002002",
-"region": "in",
-"messageId": "1797013494931130100",
-"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "info@mercyhillchurch.org",
-"subject": "Re: Question about Mercy Hill Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Mercy Hill Church? A one-word reply is fine.\n\nHarshit",
-"mailFormat": "plaintext"
-}
-},
-{
-"key": "fu:4b72c6987c89",
-"sender": "harshit",
-"to": "cornerstoneofthevalley@gmail.com",
-"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
-"account": "zoho_mail_pekin-benu",
-"args": {
-"accountId": "4716050000000002002",
-"region": "in",
-"messageId": "1797013496254119300",
-"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "cornerstoneofthevalley@gmail.com",
-"subject": "Re: Question about Cornerstone Bible Church of the Valley",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Cornerstone Bible Church of the Valley? A one-word reply is fine.\n\nHarshit",
-"mailFormat": "plaintext"
-}
-},
-{
-"key": "fu:aa9afd10ee3a",
-"sender": "harshit",
-"to": "office@collegeheights.us",
-"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
-"account": "zoho_mail_pekin-benu",
-"args": {
-"accountId": "4716050000000002002",
-"region": "in",
-"messageId": "1797013535908119300",
-"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "office@collegeheights.us",
-"subject": "Re: Question about College Heights Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for College Heights Church? A one-word reply is fine.\n\nHarshit",
-"mailFormat": "plaintext"
-}
-},
-{
-"key": "fu:dc6a7117f355",
-"sender": "harshit",
-"to": "hello@southbaycommunitychurch.com",
-"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
-"account": "zoho_mail_pekin-benu",
-"args": {
-"accountId": "4716050000000002002",
-"region": "in",
-"messageId": "1797013535890119300",
-"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "hello@southbaycommunitychurch.com",
-"subject": "Re: Question about South Bay Community Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for South Bay Community Church? A one-word reply is fine.\n\nHarshit",
-"mailFormat": "plaintext"
-}
-},
-{
-"key": "first:fd6e38390f72",
-"sender": "harshit",
-"to": "petermykim@gmail.com",
-"subject": "Question about Young Nak Seamen's Church",
+"to": "churchoffice.cvsda@gmail.com",
+"subject": "Question about Fresno Central Valley Seventh-day Adventist Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "petermykim@gmail.com",
-"subject": "Question about Young Nak Seamen's Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Young Nak Seamen's Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"toAddress": "churchoffice.cvsda@gmail.com",
+"subject": "Question about Fresno Central Valley Seventh-day Adventist Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Fresno Central Valley Seventh-day Adventist Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 },
 {
-"key": "first:3699873fecc1",
-"sender": "hello",
-"to": "info@southlandssantaana.org",
-"subject": "Question about Southlands Church Santa Ana",
+"key": "first:65f68e8c10f1",
+"sender": "harshit",
+"to": "mviewcc8833@gmail.com",
+"subject": "Question about Mountain View Community Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "info@southlandssantaana.org",
-"subject": "Question about Southlands Church Santa Ana",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Southlands Church Santa Ana needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "mviewcc8833@gmail.com",
+"subject": "Question about Mountain View Community Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Mountain View Community Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 },
 {
-"key": "first:f7eccdfca6c1",
-"sender": "hello",
-"to": "risingstarad@hotmail.com",
-"subject": "Question about Rising Star Missionary Baptist Church",
+"key": "first:7af615747e0f",
+"sender": "harshit",
+"to": "admin@cainmemorialamec.org",
+"subject": "Question about Cain Memorial African Methodist Episcopal Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "risingstarad@hotmail.com",
-"subject": "Question about Rising Star Missionary Baptist Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Rising Star Missionary Baptist Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "admin@cainmemorialamec.org",
+"subject": "Question about Cain Memorial African Methodist Episcopal Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Cain Memorial African Methodist Episcopal Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 },
 {
-"key": "first:34b3a0892f8b",
-"sender": "hello",
-"to": "hello@vinechurchmod.com",
-"subject": "Question about Vine Church Modesto",
+"key": "first:418d83d02a9f",
+"sender": "harshit",
+"to": "office@lnpc.org",
+"subject": "Question about Laguna Niguel Presbyterian Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "hello@vinechurchmod.com",
-"subject": "Question about Vine Church Modesto",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Vine Church Modesto needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "office@lnpc.org",
+"subject": "Question about Laguna Niguel Presbyterian Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Laguna Niguel Presbyterian Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 },
 {
-"key": "first:e699f21d6d25",
-"sender": "hello",
-"to": "rlccgeneral@gmail.com",
-"subject": "Question about 生命泉基督教會 River of Life Community Church",
+"key": "first:0e277c9023fd",
+"sender": "harshit",
+"to": "info@carmelpres.org",
+"subject": "Question about Carmel Presbyterian Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "rlccgeneral@gmail.com",
-"subject": "Question about 生命泉基督教會 River of Life Community Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like 生命泉基督教會 River of Life Community Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "info@carmelpres.org",
+"subject": "Question about Carmel Presbyterian Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Carmel Presbyterian Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 },
 {
-"key": "first:49607635edf4",
-"sender": "hello",
-"to": "bcc3111@gmail.com",
-"subject": "Question about Oc Beautiful Community Church",
+"key": "first:ee9c2f747c67",
+"sender": "harshit",
+"to": "office@glenpres.org",
+"subject": "Question about Glendale Presbyterian Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
+"account": "zoho_mail_pekin-benu",
 "args": {
-"accountId": "5347274000000002002",
+"accountId": "4716050000000002002",
 "region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
-"toAddress": "bcc3111@gmail.com",
-"subject": "Question about Oc Beautiful Community Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Oc Beautiful Community Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "office@glenpres.org",
+"subject": "Question about Glendale Presbyterian Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Glendale Presbyterian Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"mailFormat": "html"
+}
+},
+{
+"key": "first:1fe1972be09e",
+"sender": "harshit",
+"to": "office@losaltosumc.org",
+"subject": "Question about Los Altos United Methodist Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "office@losaltosumc.org",
+"subject": "Question about Los Altos United Methodist Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Los Altos United Methodist Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"mailFormat": "html"
+}
+},
+{
+"key": "first:e21c76835b0c",
+"sender": "harshit",
+"to": "info@evergreensgv.org",
+"subject": "Question about Evergreen SGV",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "info@evergreensgv.org",
+"subject": "Question about Evergreen SGV",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Evergreen SGV needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"mailFormat": "html"
+}
+},
+{
+"key": "first:7309d399eaad",
+"sender": "harshit",
+"to": "info@faith-fellowship.us",
+"subject": "Question about Faith Fellowship Foursquare Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "info@faith-fellowship.us",
+"subject": "Question about Faith Fellowship Foursquare Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Faith Fellowship Foursquare Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"mailFormat": "html"
+}
+},
+{
+"key": "first:7367b2288216",
+"sender": "harshit",
+"to": "stjudesinthemountains@yahoo.com",
+"subject": "Question about St Jude's In the Mountains Anglican Church",
+"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"account": "zoho_mail_pekin-benu",
+"args": {
+"accountId": "4716050000000002002",
+"region": "in",
+"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
+"toAddress": "stjudesinthemountains@yahoo.com",
+"subject": "Question about St Jude's In the Mountains Anglican Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like St Jude's In the Mountains Anglican Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 },
 {
 "key": "seed:harshit",
 "sender": "harshit",
-"to": "harshupm789@gmail.com",
-"seed_account": "gmail_sac-padder",
-"subject": "Question about Young Nak Seamen's Church",
+"to": "haagrawa123@gmail.com",
+"seed_account": "gmail_acadia-folium",
+"subject": "Question about Fresno Central Valley Seventh-day Adventist Church",
 "tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "harshupm789@gmail.com",
-"subject": "Question about Young Nak Seamen's Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Young Nak Seamen's Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
-"mailFormat": "html"
-}
-},
-{
-"key": "seed:hello",
-"sender": "hello",
-"to": "haagrawa123@gmail.com",
-"seed_account": "gmail_acadia-folium",
-"subject": "Question about Southlands Church Santa Ana",
-"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_ungot-snail",
-"args": {
-"accountId": "5347274000000002002",
-"region": "in",
-"fromAddress": "Harshit Agrawal <hello@coupondonation.com>",
 "toAddress": "haagrawa123@gmail.com",
-"subject": "Question about Southlands Church Santa Ana",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Southlands Church Santa Ana needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
+"subject": "Question about Fresno Central Valley Seventh-day Adventist Church",
+"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Fresno Central Valley Seventh-day Adventist Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
 "mailFormat": "html"
 }
 }
 ],
 "notes": [
-"harshit: cap 5 today, 1 first emails, 4 follow-ups. Held below its warm-up level (10) because the last test copy was spam.",
-"hello: cap 5 today, 5 first emails, 0 follow-ups. Held below its warm-up level (10) because the last test copy was spam.",
-"3227 website-confirmed churches still waiting after today."
+"hello: PAUSED (2026-12-18: 2 bounces of 50 sent in 14 days). Skipped.",
+"harshit: cap 10 today, 10 first emails, 0 follow-ups.",
+"3217 website-confirmed churches still waiting after today."
 ]
 }

@@ -704,19 +704,89 @@
 },
 "replied": {
 "secretarybeaumontsda@gmail.com": "2026-12-09",
-"info@themissionchurch.net": "2026-12-10"
+"info@themissionchurch.net": "2026-12-10",
+"hello@southbaycommunitychurch.com": "2026-12-18",
+"hello@connectionpointchurch.faith": "2026-12-18"
 },
 "bounced": {
 "connect@mybeacon.church": {
 "date": "2026-12-09",
 "sender": "hello"
+},
+"info@southlandssantaana.org": {
+"date": "2026-12-18",
+"sender": "hello"
 }
 },
 "suppressed": [
-"secretarybeaumontsda@gmail.com"
+"secretarybeaumontsda@gmail.com",
+"hello@connectionpointchurch.faith"
 ],
-"pending": {},
-"paused": {},
+"pending": {
+"first:500893979334": {
+"date": "2026-12-18",
+"to": "churchoffice.cvsda@gmail.com",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:65f68e8c10f1": {
+"date": "2026-12-18",
+"to": "mviewcc8833@gmail.com",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:7af615747e0f": {
+"date": "2026-12-18",
+"to": "admin@cainmemorialamec.org",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:418d83d02a9f": {
+"date": "2026-12-18",
+"to": "office@lnpc.org",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:0e277c9023fd": {
+"date": "2026-12-18",
+"to": "info@carmelpres.org",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:ee9c2f747c67": {
+"date": "2026-12-18",
+"to": "office@glenpres.org",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:1fe1972be09e": {
+"date": "2026-12-18",
+"to": "office@losaltosumc.org",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:e21c76835b0c": {
+"date": "2026-12-18",
+"to": "info@evergreensgv.org",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:7309d399eaad": {
+"date": "2026-12-18",
+"to": "info@faith-fellowship.us",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+},
+"first:7367b2288216": {
+"date": "2026-12-18",
+"to": "stjudesinthemountains@yahoo.com",
+"sender": "harshit",
+"at": "2026-12-18T18:24:12+00:00"
+}
+},
+"paused": {
+"hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
+},
 "started": {
 "harshit": "2026-12-08",
 "hello": "2026-12-08"
@@ -778,8 +848,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-17",
-"hello": "2026-12-17"
+"harshit": "2026-12-18",
+"hello": "2026-12-18"
 },
 "placement": [
 {
