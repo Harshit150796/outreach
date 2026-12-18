@@ -476,6 +476,96 @@
 "sender": "hello",
 "subject": "Question about Oc Beautiful Community Church",
 "message_id": "1797532220250130300"
+},
+"500893979334": {
+"email": "churchoffice.cvsda@gmail.com",
+"name": "Fresno Central Valley Seventh-day Adventist Church",
+"county": "Fresno",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Fresno Central Valley Seventh-day Adventist Church",
+"message_id": "1797618281617108000"
+},
+"65f68e8c10f1": {
+"email": "mviewcc8833@gmail.com",
+"name": "Mountain View Community Church",
+"county": "San Bernardino",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Mountain View Community Church",
+"message_id": "1797618281755130100"
+},
+"7af615747e0f": {
+"email": "admin@cainmemorialamec.org",
+"name": "Cain Memorial African Methodist Episcopal Church",
+"county": "Kern",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Cain Memorial African Methodist Episcopal Church",
+"message_id": "1797618281775119300"
+},
+"418d83d02a9f": {
+"email": "office@lnpc.org",
+"name": "Laguna Niguel Presbyterian Church",
+"county": "Orange",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Laguna Niguel Presbyterian Church",
+"message_id": "1797618281775119301"
+},
+"0e277c9023fd": {
+"email": "info@carmelpres.org",
+"name": "Carmel Presbyterian Church",
+"county": "Monterey",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Carmel Presbyterian Church",
+"message_id": "1797618283380119300"
+},
+"ee9c2f747c67": {
+"email": "office@glenpres.org",
+"name": "Glendale Presbyterian Church",
+"county": "Los Angeles",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Glendale Presbyterian Church",
+"message_id": "1797618307557130300"
+},
+"1fe1972be09e": {
+"email": "office@losaltosumc.org",
+"name": "Los Altos United Methodist Church",
+"county": "Los Angeles",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Los Altos United Methodist Church",
+"message_id": "1797618307502119300"
+},
+"e21c76835b0c": {
+"email": "info@evergreensgv.org",
+"name": "Evergreen SGV",
+"county": "Los Angeles",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Evergreen SGV",
+"message_id": "1797618307617108000"
+},
+"7309d399eaad": {
+"email": "info@faith-fellowship.us",
+"name": "Faith Fellowship Foursquare Church",
+"county": "Alameda",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about Faith Fellowship Foursquare Church",
+"message_id": "1797618307556130200"
+},
+"7367b2288216": {
+"email": "stjudesinthemountains@yahoo.com",
+"name": "St Jude's In the Mountains Anglican Church",
+"county": "Kern",
+"date": "2026-12-18",
+"sender": "harshit",
+"subject": "Question about St Jude's In the Mountains Anglican Church",
+"message_id": "1797618308958108000"
 }
 },
 "followups": {
@@ -722,68 +812,7 @@
 "secretarybeaumontsda@gmail.com",
 "hello@connectionpointchurch.faith"
 ],
-"pending": {
-"first:500893979334": {
-"date": "2026-12-18",
-"to": "churchoffice.cvsda@gmail.com",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:65f68e8c10f1": {
-"date": "2026-12-18",
-"to": "mviewcc8833@gmail.com",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:7af615747e0f": {
-"date": "2026-12-18",
-"to": "admin@cainmemorialamec.org",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:418d83d02a9f": {
-"date": "2026-12-18",
-"to": "office@lnpc.org",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:0e277c9023fd": {
-"date": "2026-12-18",
-"to": "info@carmelpres.org",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:ee9c2f747c67": {
-"date": "2026-12-18",
-"to": "office@glenpres.org",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:1fe1972be09e": {
-"date": "2026-12-18",
-"to": "office@losaltosumc.org",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:e21c76835b0c": {
-"date": "2026-12-18",
-"to": "info@evergreensgv.org",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:7309d399eaad": {
-"date": "2026-12-18",
-"to": "info@faith-fellowship.us",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-},
-"first:7367b2288216": {
-"date": "2026-12-18",
-"to": "stjudesinthemountains@yahoo.com",
-"sender": "harshit",
-"at": "2026-12-18T18:24:12+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -842,6 +871,12 @@
 },
 {
 "date": "2026-12-17",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-18",
 "sent": 10,
 "failed": 0,
 "unknown": 0
@@ -927,6 +962,12 @@
 {
 "date": "2026-12-17",
 "sender": "hello",
+"seed": "haagrawa123@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-18",
+"sender": "harshit",
 "seed": "haagrawa123@gmail.com",
 "where": "primary"
 }
