@@ -566,6 +566,87 @@
 "sender": "harshit",
 "subject": "Question about St Jude's In the Mountains Anglican Church",
 "message_id": "1797618308958108000"
+},
+"b346db823e9b": {
+"email": "office@palmdalecc.org",
+"name": "Palmdale Community Church",
+"county": "Los Angeles",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Palmdale Community Church",
+"message_id": "1797877511490130100"
+},
+"fbb9eee7b89c": {
+"email": "info@newidentity.church",
+"name": "New Identity Church",
+"county": "San Bernardino",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about New Identity Church",
+"message_id": "1797877511577130300"
+},
+"0e395e4ec23c": {
+"email": "contactus@trinitychapellifecenter.org",
+"name": "Trinity Chapel Life Center",
+"county": "Los Angeles",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Trinity Chapel Life Center",
+"message_id": "1797877511487130100"
+},
+"b209e126e721": {
+"email": "contactus@commonschurchsd.com",
+"name": "Commons Church",
+"county": "San Diego",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Commons Church",
+"message_id": "1797877512742130300"
+},
+"e47cc45a4943": {
+"email": "praisechapel.adlnto@gmail.com",
+"name": "Praise Chapel",
+"county": "Los Angeles",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Praise Chapel",
+"message_id": "1797877548805130100"
+},
+"e44862b83545": {
+"email": "bethelsunvalley@gmail.com",
+"name": "Bethel Christian Reformed Church",
+"county": "Los Angeles",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Bethel Christian Reformed Church",
+"message_id": "1797877548964108000"
+},
+"73a83e9ce900": {
+"email": "info@orchardventura.org",
+"name": "Orchard Community Church",
+"county": "Ventura",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Orchard Community Church",
+"message_id": "1797877548843130200"
+},
+"84ec6ccd50b5": {
+"email": "info@everynationcitychurch.com",
+"name": "Every Nation City Church",
+"county": "Los Angeles",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about Every Nation City Church",
+"message_id": "1797877548834130100"
+},
+"71098cfa276d": {
+"email": "firstag29palms@gmail.com",
+"name": "First Assembly of God Church",
+"county": "San Bernardino",
+"date": "2026-12-21",
+"sender": "harshit",
+"subject": "Question about First Assembly of God Church",
+"message_id": "1797877550299130300"
 }
 },
 "followups": {
@@ -790,6 +871,12 @@
 "date": "2026-12-17",
 "sender": "harshit",
 "message_id": "1797532192157130300"
+},
+"fd6e38390f72": {
+"email": "petermykim@gmail.com",
+"date": "2026-12-21",
+"sender": "harshit",
+"message_id": "1797877511488130100"
 }
 },
 "replied": {
@@ -812,68 +899,7 @@
 "secretarybeaumontsda@gmail.com",
 "hello@connectionpointchurch.faith"
 ],
-"pending": {
-"fu:fd6e38390f72": {
-"date": "2026-12-21",
-"to": "petermykim@gmail.com",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:b346db823e9b": {
-"date": "2026-12-21",
-"to": "office@palmdalecc.org",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:fbb9eee7b89c": {
-"date": "2026-12-21",
-"to": "info@newidentity.church",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:0e395e4ec23c": {
-"date": "2026-12-21",
-"to": "contactus@trinitychapellifecenter.org",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:b209e126e721": {
-"date": "2026-12-21",
-"to": "contactus@commonschurchsd.com",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:e47cc45a4943": {
-"date": "2026-12-21",
-"to": "praisechapel.adlnto@gmail.com",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:e44862b83545": {
-"date": "2026-12-21",
-"to": "bethelsunvalley@gmail.com",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:73a83e9ce900": {
-"date": "2026-12-21",
-"to": "info@orchardventura.org",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:84ec6ccd50b5": {
-"date": "2026-12-21",
-"to": "info@everynationcitychurch.com",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-},
-"first:71098cfa276d": {
-"date": "2026-12-21",
-"to": "firstag29palms@gmail.com",
-"sender": "harshit",
-"at": "2026-12-21T18:24:39+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -938,6 +964,12 @@
 },
 {
 "date": "2026-12-18",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-21",
 "sent": 10,
 "failed": 0,
 "unknown": 0
@@ -1028,6 +1060,12 @@
 },
 {
 "date": "2026-12-18",
+"sender": "harshit",
+"seed": "haagrawa123@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-21",
 "sender": "harshit",
 "seed": "haagrawa123@gmail.com",
 "where": "primary"
