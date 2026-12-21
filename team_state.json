@@ -812,7 +812,68 @@
 "secretarybeaumontsda@gmail.com",
 "hello@connectionpointchurch.faith"
 ],
-"pending": {},
+"pending": {
+"fu:fd6e38390f72": {
+"date": "2026-12-21",
+"to": "petermykim@gmail.com",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:b346db823e9b": {
+"date": "2026-12-21",
+"to": "office@palmdalecc.org",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:fbb9eee7b89c": {
+"date": "2026-12-21",
+"to": "info@newidentity.church",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:0e395e4ec23c": {
+"date": "2026-12-21",
+"to": "contactus@trinitychapellifecenter.org",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:b209e126e721": {
+"date": "2026-12-21",
+"to": "contactus@commonschurchsd.com",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:e47cc45a4943": {
+"date": "2026-12-21",
+"to": "praisechapel.adlnto@gmail.com",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:e44862b83545": {
+"date": "2026-12-21",
+"to": "bethelsunvalley@gmail.com",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:73a83e9ce900": {
+"date": "2026-12-21",
+"to": "info@orchardventura.org",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:84ec6ccd50b5": {
+"date": "2026-12-21",
+"to": "info@everynationcitychurch.com",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+},
+"first:71098cfa276d": {
+"date": "2026-12-21",
+"to": "firstag29palms@gmail.com",
+"sender": "harshit",
+"at": "2026-12-21T18:24:39+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -883,8 +944,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-18",
-"hello": "2026-12-18"
+"harshit": "2026-12-21",
+"hello": "2026-12-21"
 },
 "placement": [
 {
