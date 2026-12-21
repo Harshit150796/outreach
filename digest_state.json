@@ -1554,6 +1554,7 @@
 "resend:ff8cc5b03861",
 "team_first:08dab9016565",
 "team_first:0e277c9023fd",
+"team_first:0e395e4ec23c",
 "team_first:104e7704a6b7",
 "team_first:1464708f102a",
 "team_first:1bb16492efa8",
@@ -1580,18 +1581,23 @@
 "team_first:65f68e8c10f1",
 "team_first:6ab93938aefb",
 "team_first:6d75b9215788",
+"team_first:71098cfa276d",
 "team_first:71ba042adbfb",
 "team_first:7309d399eaad",
 "team_first:7367b2288216",
+"team_first:73a83e9ce900",
 "team_first:7ad25764133c",
 "team_first:7af058996f38",
 "team_first:7af615747e0f",
 "team_first:83f43b2017c5",
 "team_first:84627e3d39c7",
+"team_first:84ec6ccd50b5",
 "team_first:9de22a06a0fd",
 "team_first:aa9afd10ee3a",
 "team_first:ae0796b80917",
 "team_first:ae0a2af9530b",
+"team_first:b209e126e721",
+"team_first:b346db823e9b",
 "team_first:b913e2113c14",
 "team_first:bcbaf4611ba3",
 "team_first:bdd99d2518c9",
@@ -1609,11 +1615,14 @@
 "team_first:e21c76835b0c",
 "team_first:e35c78c1888a",
 "team_first:e423836264de",
+"team_first:e44862b83545",
+"team_first:e47cc45a4943",
 "team_first:e699f21d6d25",
 "team_first:ebc6392f565a",
 "team_first:ee9c2f747c67",
 "team_first:f0a65c4391c4",
 "team_first:f7eccdfca6c1",
+"team_first:fbb9eee7b89c",
 "team_first:fd6e38390f72",
 "team_fu:08dab9016565",
 "team_fu:104e7704a6b7",
@@ -1651,7 +1660,8 @@
 "team_fu:e04ec9c6cabe",
 "team_fu:e35c78c1888a",
 "team_fu:e423836264de",
-"team_fu:f0a65c4391c4"
+"team_fu:f0a65c4391c4",
+"team_fu:fd6e38390f72"
 ],
 "sent": [
 {
@@ -1853,6 +1863,11 @@
 "date": "2026-12-18",
 "churches": 10,
 "resend_id": "01a28a67-c21b-7ed0-8a1a-de85a809a096"
+},
+{
+"date": "2026-12-21",
+"churches": 10,
+"resend_id": "01a299da-f510-77fd-98a4-fce34cfee9cb"
 }
 ]
 }
