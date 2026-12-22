@@ -647,6 +647,51 @@
 "sender": "harshit",
 "subject": "Question about First Assembly of God Church",
 "message_id": "1797877550299130300"
+},
+"b619798e0eb6": {
+"email": "church@gracelancaster.org",
+"name": "Grace Lutheran Church",
+"county": "Los Angeles",
+"date": "2026-12-22",
+"sender": "harshit",
+"subject": "Question about Grace Lutheran Church",
+"message_id": "1797963980313130200"
+},
+"4d8d9fa85695": {
+"email": "spasdconnect@gmail.com",
+"name": "Shepherd's Pasture Assembly",
+"county": "San Diego",
+"date": "2026-12-22",
+"sender": "harshit",
+"subject": "Question about Shepherd's Pasture Assembly",
+"message_id": "1797963980319130200"
+},
+"0c75a0b02029": {
+"email": "greatercornerstonela@gmail.com",
+"name": "Greater Cornerstone Baptist",
+"county": "Los Angeles",
+"date": "2026-12-22",
+"sender": "harshit",
+"subject": "Question about Greater Cornerstone Baptist",
+"message_id": "1797963980298130300"
+},
+"9f83635dd313": {
+"email": "hspministries@gmail.com",
+"name": "HSPM",
+"county": "San Bernardino",
+"date": "2026-12-22",
+"sender": "harshit",
+"subject": "Question about Hspm",
+"message_id": "1797963980328108000"
+},
+"f4b2c12e1da6": {
+"email": "info@isayarise.com",
+"name": "Arise International Church",
+"county": "Los Angeles",
+"date": "2026-12-22",
+"sender": "harshit",
+"subject": "Question about Arise International Church",
+"message_id": "1797963981821130300"
 }
 },
 "followups": {
@@ -877,6 +922,66 @@
 "date": "2026-12-21",
 "sender": "harshit",
 "message_id": "1797877511488130100"
+},
+"500893979334": {
+"email": "churchoffice.cvsda@gmail.com",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963910125130300"
+},
+"65f68e8c10f1": {
+"email": "mviewcc8833@gmail.com",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963910125130302"
+},
+"7af615747e0f": {
+"email": "admin@cainmemorialamec.org",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963910125130301"
+},
+"418d83d02a9f": {
+"email": "office@lnpc.org",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963910063130200"
+},
+"0e277c9023fd": {
+"email": "info@carmelpres.org",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963911657119300"
+},
+"ee9c2f747c67": {
+"email": "office@glenpres.org",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963946067119300"
+},
+"1fe1972be09e": {
+"email": "office@losaltosumc.org",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963946088119301"
+},
+"e21c76835b0c": {
+"email": "info@evergreensgv.org",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963946073119300"
+},
+"7309d399eaad": {
+"email": "info@faith-fellowship.us",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963946102130300"
+},
+"7367b2288216": {
+"email": "stjudesinthemountains@yahoo.com",
+"date": "2026-12-22",
+"sender": "harshit",
+"message_id": "1797963947424108000"
 }
 },
 "replied": {
@@ -901,98 +1006,7 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {
-"fu:500893979334": {
-"date": "2026-12-22",
-"to": "churchoffice.cvsda@gmail.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:65f68e8c10f1": {
-"date": "2026-12-22",
-"to": "mviewcc8833@gmail.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:7af615747e0f": {
-"date": "2026-12-22",
-"to": "admin@cainmemorialamec.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:418d83d02a9f": {
-"date": "2026-12-22",
-"to": "office@lnpc.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:0e277c9023fd": {
-"date": "2026-12-22",
-"to": "info@carmelpres.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:ee9c2f747c67": {
-"date": "2026-12-22",
-"to": "office@glenpres.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:1fe1972be09e": {
-"date": "2026-12-22",
-"to": "office@losaltosumc.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:e21c76835b0c": {
-"date": "2026-12-22",
-"to": "info@evergreensgv.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:7309d399eaad": {
-"date": "2026-12-22",
-"to": "info@faith-fellowship.us",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"fu:7367b2288216": {
-"date": "2026-12-22",
-"to": "stjudesinthemountains@yahoo.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"first:b619798e0eb6": {
-"date": "2026-12-22",
-"to": "church@gracelancaster.org",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"first:4d8d9fa85695": {
-"date": "2026-12-22",
-"to": "spasdconnect@gmail.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"first:0c75a0b02029": {
-"date": "2026-12-22",
-"to": "greatercornerstonela@gmail.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"first:9f83635dd313": {
-"date": "2026-12-22",
-"to": "hspministries@gmail.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-},
-"first:f4b2c12e1da6": {
-"date": "2026-12-22",
-"to": "info@isayarise.com",
-"sender": "harshit",
-"at": "2026-12-22T18:24:39+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1064,6 +1078,12 @@
 {
 "date": "2026-12-21",
 "sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-22",
+"sent": 15,
 "failed": 0,
 "unknown": 0
 }
@@ -1161,6 +1181,12 @@
 "date": "2026-12-21",
 "sender": "harshit",
 "seed": "haagrawa123@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-22",
+"sender": "harshit",
+"seed": "jack.coupondonation@gmail.com",
 "where": "primary"
 }
 ]
