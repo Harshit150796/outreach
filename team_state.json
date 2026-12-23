@@ -999,6 +999,10 @@
 "info@southlandssantaana.org": {
 "date": "2026-12-18",
 "sender": "hello"
+},
+"hspministries@gmail.com": {
+"date": "2026-12-23",
+"sender": "harshit"
 }
 },
 "suppressed": [
@@ -1006,7 +1010,68 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {},
+"pending": {
+"first:f6b4252042ab": {
+"date": "2026-12-23",
+"to": "connect@bethelchapeldelano.com",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:cffe26231b3a": {
+"date": "2026-12-23",
+"to": "office@parksidechurchbakersfield.com",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:a4fb432c5e63": {
+"date": "2026-12-23",
+"to": "office@sinai.church",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:61cdfac3832e": {
+"date": "2026-12-23",
+"to": "info@themainstchurch.org",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:b6897b4e81de": {
+"date": "2026-12-23",
+"to": "info@hopesb.com",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:8c53a3836532": {
+"date": "2026-12-23",
+"to": "parishadmin@stmarks-upland.org",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:33aedabb911a": {
+"date": "2026-12-23",
+"to": "solidrockbaptistchurch.la@gmail.com",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:188e88d11968": {
+"date": "2026-12-23",
+"to": "pastortonyvartanian@gmail.com",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:ed4ba4a47e3d": {
+"date": "2026-12-23",
+"to": "info@kermanbaptist.org",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+},
+"first:c3bebec390b7": {
+"date": "2026-12-23",
+"to": "info@fsbccoalinga.org",
+"sender": "harshit",
+"at": "2026-12-23T18:24:56+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1089,8 +1154,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-22",
-"hello": "2026-12-22"
+"harshit": "2026-12-23",
+"hello": "2026-12-23"
 },
 "placement": [
 {
