@@ -692,6 +692,96 @@
 "sender": "harshit",
 "subject": "Question about Arise International Church",
 "message_id": "1797963981821130300"
+},
+"f6b4252042ab": {
+"email": "connect@bethelchapeldelano.com",
+"name": "Bethel Chapel Filipino Assembly of God",
+"county": "Kern",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Bethel Chapel Filipino Assembly of God",
+"message_id": "1798050335753130100"
+},
+"cffe26231b3a": {
+"email": "office@parksidechurchbakersfield.com",
+"name": "Parkside Church",
+"county": "Kern",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Parkside Church",
+"message_id": "1798050335741130200"
+},
+"a4fb432c5e63": {
+"email": "office@sinai.church",
+"name": "Mt Sinai Missionary Baptist Church",
+"county": "Los Angeles",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Mt Sinai Missionary Baptist Church",
+"message_id": "1798050335740130200"
+},
+"61cdfac3832e": {
+"email": "info@themainstchurch.org",
+"name": "Main Street Church",
+"county": "Riverside",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Main Street Church",
+"message_id": "1798050335747108000"
+},
+"b6897b4e81de": {
+"email": "info@hopesb.com",
+"name": "Hope Santa Barbara",
+"county": "Santa Barbara",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Hope Santa Barbara",
+"message_id": "1798050337415130100"
+},
+"8c53a3836532": {
+"email": "parishadmin@stmarks-upland.org",
+"name": "St Mark's Episcopal Church",
+"county": "San Bernardino",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about St Mark's Episcopal Church",
+"message_id": "1798050377184130200"
+},
+"33aedabb911a": {
+"email": "solidrockbaptistchurch.la@gmail.com",
+"name": "Solid Rock Baptist Tabernacle",
+"county": "Los Angeles",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Solid Rock Baptist Tabernacle",
+"message_id": "1798050377258108000"
+},
+"188e88d11968": {
+"email": "pastortonyvartanian@gmail.com",
+"name": "First International Church of Living Waters",
+"county": "Los Angeles",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about First International Church of Living Waters",
+"message_id": "1798050377232130300"
+},
+"ed4ba4a47e3d": {
+"email": "info@kermanbaptist.org",
+"name": "Kerman Baptist Church",
+"county": "Fresno",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about Kerman Baptist Church",
+"message_id": "1798050377184130201"
+},
+"c3bebec390b7": {
+"email": "info@fsbccoalinga.org",
+"name": "First Southern Baptist Church",
+"county": "Fresno",
+"date": "2026-12-23",
+"sender": "harshit",
+"subject": "Question about First Southern Baptist Church",
+"message_id": "1798050378322130100"
 }
 },
 "followups": {
@@ -1010,68 +1100,7 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {
-"first:f6b4252042ab": {
-"date": "2026-12-23",
-"to": "connect@bethelchapeldelano.com",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:cffe26231b3a": {
-"date": "2026-12-23",
-"to": "office@parksidechurchbakersfield.com",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:a4fb432c5e63": {
-"date": "2026-12-23",
-"to": "office@sinai.church",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:61cdfac3832e": {
-"date": "2026-12-23",
-"to": "info@themainstchurch.org",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:b6897b4e81de": {
-"date": "2026-12-23",
-"to": "info@hopesb.com",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:8c53a3836532": {
-"date": "2026-12-23",
-"to": "parishadmin@stmarks-upland.org",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:33aedabb911a": {
-"date": "2026-12-23",
-"to": "solidrockbaptistchurch.la@gmail.com",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:188e88d11968": {
-"date": "2026-12-23",
-"to": "pastortonyvartanian@gmail.com",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:ed4ba4a47e3d": {
-"date": "2026-12-23",
-"to": "info@kermanbaptist.org",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-},
-"first:c3bebec390b7": {
-"date": "2026-12-23",
-"to": "info@fsbccoalinga.org",
-"sender": "harshit",
-"at": "2026-12-23T18:24:56+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1149,6 +1178,12 @@
 {
 "date": "2026-12-22",
 "sent": 15,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-23",
+"sent": 10,
 "failed": 0,
 "unknown": 0
 }
@@ -1252,6 +1287,12 @@
 "date": "2026-12-22",
 "sender": "harshit",
 "seed": "jack.coupondonation@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-23",
+"sender": "harshit",
+"seed": "harshupm789@gmail.com",
 "where": "primary"
 }
 ]
