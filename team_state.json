@@ -1100,7 +1100,68 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {},
+"pending": {
+"first:34186e2054d5": {
+"date": "2026-12-24",
+"to": "hinkleybiblechurch@yahoo.com",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:610971ce1646": {
+"date": "2026-12-24",
+"to": "info@livinghopeopc.com",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:e50539a76b5c": {
+"date": "2026-12-24",
+"to": "contact@fulloffaith.org",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:beba50abfa09": {
+"date": "2026-12-24",
+"to": "info@greenvalley.church",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:9c7d173ff111": {
+"date": "2026-12-24",
+"to": "info@stmaryschurchla.org",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:ddd63cda9aec": {
+"date": "2026-12-24",
+"to": "connect@echolb.com",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:7bfeea39cf41": {
+"date": "2026-12-24",
+"to": "aumc.ca@gmail.com",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:2f9bfab30801": {
+"date": "2026-12-24",
+"to": "ccbendizion@gmail.com",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:7778bebd7079": {
+"date": "2026-12-24",
+"to": "hello@nlnc.org",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+},
+"first:208980c68fe3": {
+"date": "2026-12-24",
+"to": "info@reconcilela.church",
+"sender": "harshit",
+"at": "2026-12-24T18:24:17+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1189,8 +1250,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-23",
-"hello": "2026-12-23"
+"harshit": "2026-12-24",
+"hello": "2026-12-24"
 },
 "placement": [
 {
