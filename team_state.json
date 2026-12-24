@@ -782,6 +782,96 @@
 "sender": "harshit",
 "subject": "Question about First Southern Baptist Church",
 "message_id": "1798050378322130100"
+},
+"34186e2054d5": {
+"email": "hinkleybiblechurch@yahoo.com",
+"name": "Hinkley Bible Church",
+"county": "San Bernardino",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Hinkley Bible Church",
+"message_id": "1798136697549130100"
+},
+"610971ce1646": {
+"email": "info@livinghopeopc.com",
+"name": "Living Hope Orthodox Presbyterian Church",
+"county": "Los Angeles",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Living Hope Orthodox Presbyterian Church",
+"message_id": "1798136697586130300"
+},
+"e50539a76b5c": {
+"email": "contact@fulloffaith.org",
+"name": "Full of Faith Christian Center",
+"county": "Los Angeles",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Full of Faith Christian Center",
+"message_id": "1798136697586130301"
+},
+"beba50abfa09": {
+"email": "info@greenvalley.church",
+"name": "Green Valley Community Church",
+"county": "El Dorado",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Green Valley Community Church",
+"message_id": "1798136697683130200"
+},
+"9c7d173ff111": {
+"email": "info@stmaryschurchla.org",
+"name": "St. Mary's Jacobite Syrian Orthodox Church",
+"county": "Los Angeles",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about St. Mary's Jacobite Syrian Orthodox Church",
+"message_id": "1798136699319108000"
+},
+"ddd63cda9aec": {
+"email": "connect@echolb.com",
+"name": "Echo Church",
+"county": "Los Angeles",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Echo Church",
+"message_id": "1798136730874130101"
+},
+"7bfeea39cf41": {
+"email": "aumc.ca@gmail.com",
+"name": "Albany United Methodist Church",
+"county": "Alameda",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Albany United Methodist Church",
+"message_id": "1798136730874130300"
+},
+"2f9bfab30801": {
+"email": "ccbendizion@gmail.com",
+"name": "Calvary Chapel BendiZion",
+"county": "Los Angeles",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Calvary Chapel BendiZion",
+"message_id": "1798136730867130100"
+},
+"7778bebd7079": {
+"email": "hello@nlnc.org",
+"name": "New Life Church",
+"county": "Santa Clara",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about New Life Church",
+"message_id": "1798136731057119300"
+},
+"208980c68fe3": {
+"email": "info@reconcilela.church",
+"name": "Reconcile Church",
+"county": "Los Angeles",
+"date": "2026-12-24",
+"sender": "harshit",
+"subject": "Question about Reconcile Church",
+"message_id": "1798136732198130200"
 }
 },
 "followups": {
@@ -1100,68 +1190,7 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {
-"first:34186e2054d5": {
-"date": "2026-12-24",
-"to": "hinkleybiblechurch@yahoo.com",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:610971ce1646": {
-"date": "2026-12-24",
-"to": "info@livinghopeopc.com",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:e50539a76b5c": {
-"date": "2026-12-24",
-"to": "contact@fulloffaith.org",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:beba50abfa09": {
-"date": "2026-12-24",
-"to": "info@greenvalley.church",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:9c7d173ff111": {
-"date": "2026-12-24",
-"to": "info@stmaryschurchla.org",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:ddd63cda9aec": {
-"date": "2026-12-24",
-"to": "connect@echolb.com",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:7bfeea39cf41": {
-"date": "2026-12-24",
-"to": "aumc.ca@gmail.com",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:2f9bfab30801": {
-"date": "2026-12-24",
-"to": "ccbendizion@gmail.com",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:7778bebd7079": {
-"date": "2026-12-24",
-"to": "hello@nlnc.org",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-},
-"first:208980c68fe3": {
-"date": "2026-12-24",
-"to": "info@reconcilela.church",
-"sender": "harshit",
-"at": "2026-12-24T18:24:17+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1244,6 +1273,12 @@
 },
 {
 "date": "2026-12-23",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-24",
 "sent": 10,
 "failed": 0,
 "unknown": 0
@@ -1354,6 +1389,12 @@
 "date": "2026-12-23",
 "sender": "harshit",
 "seed": "harshupm789@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-24",
+"sender": "harshit",
+"seed": "haagrawa123@gmail.com",
 "where": "primary"
 }
 ]
