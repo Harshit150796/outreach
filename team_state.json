@@ -1169,7 +1169,8 @@
 "info@themissionchurch.net": "2026-12-10",
 "hello@southbaycommunitychurch.com": "2026-12-18",
 "hello@connectionpointchurch.faith": "2026-12-18",
-"info@everynationcitychurch.com": "2026-12-22"
+"info@everynationcitychurch.com": "2026-12-22",
+"millerm@greenvalley.church": "2026-12-25"
 },
 "bounced": {
 "connect@mybeacon.church": {
@@ -1190,7 +1191,68 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {},
+"pending": {
+"fu:b346db823e9b": {
+"date": "2026-12-25",
+"to": "office@palmdalecc.org",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:fbb9eee7b89c": {
+"date": "2026-12-25",
+"to": "info@newidentity.church",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:0e395e4ec23c": {
+"date": "2026-12-25",
+"to": "contactus@trinitychapellifecenter.org",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:b209e126e721": {
+"date": "2026-12-25",
+"to": "contactus@commonschurchsd.com",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:e47cc45a4943": {
+"date": "2026-12-25",
+"to": "praisechapel.adlnto@gmail.com",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:e44862b83545": {
+"date": "2026-12-25",
+"to": "bethelsunvalley@gmail.com",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:73a83e9ce900": {
+"date": "2026-12-25",
+"to": "info@orchardventura.org",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"fu:71098cfa276d": {
+"date": "2026-12-25",
+"to": "firstag29palms@gmail.com",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"first:2f394b23fd97": {
+"date": "2026-12-25",
+"to": "connect.atmos@gmail.com",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+},
+"first:9d7698f10380": {
+"date": "2026-12-25",
+"to": "info@gracecollectivechurch.org",
+"sender": "harshit",
+"at": "2026-12-25T18:24:45+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1285,8 +1347,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-24",
-"hello": "2026-12-24"
+"harshit": "2026-12-25",
+"hello": "2026-12-25"
 },
 "placement": [
 {
