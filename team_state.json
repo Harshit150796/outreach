@@ -872,6 +872,24 @@
 "sender": "harshit",
 "subject": "Question about Reconcile Church",
 "message_id": "1798136732198130200"
+},
+"2f394b23fd97": {
+"email": "connect.atmos@gmail.com",
+"name": "Atmosphere Church",
+"county": "Riverside",
+"date": "2026-12-25",
+"sender": "harshit",
+"subject": "Question about Atmosphere Church",
+"message_id": "1798223140227108000"
+},
+"9d7698f10380": {
+"email": "info@gracecollectivechurch.org",
+"name": "Grace Collective Church - Roseville",
+"county": "Placer",
+"date": "2026-12-25",
+"sender": "harshit",
+"subject": "Question about Grace Collective Church - Roseville",
+"message_id": "1798223141898130200"
 }
 },
 "followups": {
@@ -1162,6 +1180,54 @@
 "date": "2026-12-22",
 "sender": "harshit",
 "message_id": "1797963947424108000"
+},
+"b346db823e9b": {
+"email": "office@palmdalecc.org",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223113630130200"
+},
+"fbb9eee7b89c": {
+"email": "info@newidentity.church",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223113603130300"
+},
+"0e395e4ec23c": {
+"email": "contactus@trinitychapellifecenter.org",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223113584119300"
+},
+"b209e126e721": {
+"email": "contactus@commonschurchsd.com",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223113608130100"
+},
+"e47cc45a4943": {
+"email": "praisechapel.adlnto@gmail.com",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223114912108000"
+},
+"e44862b83545": {
+"email": "bethelsunvalley@gmail.com",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223140286130300"
+},
+"73a83e9ce900": {
+"email": "info@orchardventura.org",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223140858130200"
+},
+"71098cfa276d": {
+"email": "firstag29palms@gmail.com",
+"date": "2026-12-25",
+"sender": "harshit",
+"message_id": "1798223140741130100"
 }
 },
 "replied": {
@@ -1191,68 +1257,7 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {
-"fu:b346db823e9b": {
-"date": "2026-12-25",
-"to": "office@palmdalecc.org",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:fbb9eee7b89c": {
-"date": "2026-12-25",
-"to": "info@newidentity.church",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:0e395e4ec23c": {
-"date": "2026-12-25",
-"to": "contactus@trinitychapellifecenter.org",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:b209e126e721": {
-"date": "2026-12-25",
-"to": "contactus@commonschurchsd.com",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:e47cc45a4943": {
-"date": "2026-12-25",
-"to": "praisechapel.adlnto@gmail.com",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:e44862b83545": {
-"date": "2026-12-25",
-"to": "bethelsunvalley@gmail.com",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:73a83e9ce900": {
-"date": "2026-12-25",
-"to": "info@orchardventura.org",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"fu:71098cfa276d": {
-"date": "2026-12-25",
-"to": "firstag29palms@gmail.com",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"first:2f394b23fd97": {
-"date": "2026-12-25",
-"to": "connect.atmos@gmail.com",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-},
-"first:9d7698f10380": {
-"date": "2026-12-25",
-"to": "info@gracecollectivechurch.org",
-"sender": "harshit",
-"at": "2026-12-25T18:24:45+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1341,6 +1346,12 @@
 },
 {
 "date": "2026-12-24",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-25",
 "sent": 10,
 "failed": 0,
 "unknown": 0
@@ -1457,6 +1468,12 @@
 "date": "2026-12-24",
 "sender": "harshit",
 "seed": "haagrawa123@gmail.com",
+"where": "primary"
+},
+{
+"date": "2026-12-25",
+"sender": "harshit",
+"seed": "jack.coupondonation@gmail.com",
 "where": "primary"
 }
 ]
