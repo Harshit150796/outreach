@@ -1,198 +1,180 @@
 {
-"date": "2026-12-25",
+"date": "2026-12-28",
 "items": [
 {
-"key": "fu:b346db823e9b",
+"key": "fu:b619798e0eb6",
 "sender": "harshit",
-"to": "office@palmdalecc.org",
+"to": "church@gracelancaster.org",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877511490130100",
+"messageId": "1797963980313130200",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "office@palmdalecc.org",
-"subject": "Re: Question about Palmdale Community Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Palmdale Community Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "church@gracelancaster.org",
+"subject": "Re: Question about Grace Lutheran Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Grace Lutheran Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:fbb9eee7b89c",
+"key": "fu:4d8d9fa85695",
 "sender": "harshit",
-"to": "info@newidentity.church",
+"to": "spasdconnect@gmail.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877511577130300",
+"messageId": "1797963980319130200",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "info@newidentity.church",
-"subject": "Re: Question about New Identity Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for New Identity Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "spasdconnect@gmail.com",
+"subject": "Re: Question about Shepherd's Pasture Assembly",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Shepherd's Pasture Assembly? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:0e395e4ec23c",
+"key": "fu:0c75a0b02029",
 "sender": "harshit",
-"to": "contactus@trinitychapellifecenter.org",
+"to": "greatercornerstonela@gmail.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877511487130100",
+"messageId": "1797963980298130300",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "contactus@trinitychapellifecenter.org",
-"subject": "Re: Question about Trinity Chapel Life Center",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Trinity Chapel Life Center? A one-word reply is fine.\n\nHarshit",
+"toAddress": "greatercornerstonela@gmail.com",
+"subject": "Re: Question about Greater Cornerstone Baptist",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Greater Cornerstone Baptist? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:b209e126e721",
+"key": "fu:f4b2c12e1da6",
 "sender": "harshit",
-"to": "contactus@commonschurchsd.com",
+"to": "info@isayarise.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877512742130300",
+"messageId": "1797963981821130300",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "contactus@commonschurchsd.com",
-"subject": "Re: Question about Commons Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Commons Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "info@isayarise.com",
+"subject": "Re: Question about Arise International Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Arise International Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:e47cc45a4943",
+"key": "fu:f6b4252042ab",
 "sender": "harshit",
-"to": "praisechapel.adlnto@gmail.com",
+"to": "connect@bethelchapeldelano.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877548805130100",
+"messageId": "1798050335753130100",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "praisechapel.adlnto@gmail.com",
-"subject": "Re: Question about Praise Chapel",
-"content": "Hi Pastor Ramirez,\n\nBringing this back up in case it got buried. Would a short overview be useful for Praise Chapel? A one-word reply is fine.\n\nHarshit",
+"toAddress": "connect@bethelchapeldelano.com",
+"subject": "Re: Question about Bethel Chapel Filipino Assembly of God",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Bethel Chapel Filipino Assembly of God? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:e44862b83545",
+"key": "fu:cffe26231b3a",
 "sender": "harshit",
-"to": "bethelsunvalley@gmail.com",
+"to": "office@parksidechurchbakersfield.com",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877548964108000",
+"messageId": "1798050335741130200",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "bethelsunvalley@gmail.com",
-"subject": "Re: Question about Bethel Christian Reformed Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Bethel Christian Reformed Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@parksidechurchbakersfield.com",
+"subject": "Re: Question about Parkside Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Parkside Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:73a83e9ce900",
+"key": "fu:a4fb432c5e63",
 "sender": "harshit",
-"to": "info@orchardventura.org",
+"to": "office@sinai.church",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877548843130200",
+"messageId": "1798050335740130200",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "info@orchardventura.org",
-"subject": "Re: Question about Orchard Community Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Orchard Community Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "office@sinai.church",
+"subject": "Re: Question about Mt Sinai Missionary Baptist Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Mt Sinai Missionary Baptist Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "fu:71098cfa276d",
+"key": "fu:61cdfac3832e",
 "sender": "harshit",
-"to": "firstag29palms@gmail.com",
+"to": "info@themainstchurch.org",
 "tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
-"messageId": "1797877550299130300",
+"messageId": "1798050335747108000",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "firstag29palms@gmail.com",
-"subject": "Re: Question about First Assembly of God Church",
-"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for First Assembly of God Church? A one-word reply is fine.\n\nHarshit",
+"toAddress": "info@themainstchurch.org",
+"subject": "Re: Question about Main Street Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Main Street Church? A one-word reply is fine.\n\nHarshit",
 "mailFormat": "plaintext"
 }
 },
 {
-"key": "first:2f394b23fd97",
+"key": "fu:b6897b4e81de",
 "sender": "harshit",
-"to": "connect.atmos@gmail.com",
-"subject": "Question about Atmosphere Church",
-"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"to": "info@hopesb.com",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
+"messageId": "1798050337415130100",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "connect.atmos@gmail.com",
-"subject": "Question about Atmosphere Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Atmosphere Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
-"mailFormat": "html"
+"toAddress": "info@hopesb.com",
+"subject": "Re: Question about Hope Santa Barbara",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for Hope Santa Barbara? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
 }
 },
 {
-"key": "first:9d7698f10380",
+"key": "fu:8c53a3836532",
 "sender": "harshit",
-"to": "info@gracecollectivechurch.org",
-"subject": "Question about Grace Collective Church - Roseville",
-"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+"to": "parishadmin@stmarks-upland.org",
+"tool": "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
 "account": "zoho_mail_pekin-benu",
 "args": {
 "accountId": "4716050000000002002",
 "region": "in",
+"messageId": "1798050377184130200",
 "fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "info@gracecollectivechurch.org",
-"subject": "Question about Grace Collective Church - Roseville",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Grace Collective Church - Roseville needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
-"mailFormat": "html"
-}
-},
-{
-"key": "seed:harshit",
-"sender": "harshit",
-"to": "jack.coupondonation@gmail.com",
-"seed_account": "gmail_lacy-formyl",
-"subject": "Question about Atmosphere Church",
-"tool": "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
-"account": "zoho_mail_pekin-benu",
-"args": {
-"accountId": "4716050000000002002",
-"region": "in",
-"fromAddress": "Harshit Agrawal <harshit.agrawal@coupondonation.com>",
-"toAddress": "jack.coupondonation@gmail.com",
-"subject": "Question about Atmosphere Church",
-"content": "<div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; color: #222222;\">\n<p>Hi there,</p>\n<p>Families often come to churches like Atmosphere Church needing help with groceries, travel or a medical bill, and even the most generous church can't meet every need. That's why I started CouponDonation.</p>\n<p>A family, or someone at the church for them, starts a free fundraiser, and people help directly with store gift cards, never cash. Every gift is tracked, and 100% reaches the family.</p>\n<p>Would a short call be useful? You can <a href=\"https://calendly.com/connect-coupondonation/-\">book a 30-minute call</a> or <a href=\"https://www.coupondonation.com\">see how CouponDonation works</a>.</p>\n<p>Harshit Agrawal<br>Founder, CouponDonation<br>300 Creek View Road, Suite 209, Newark, DE 19711<br>Reply \"no thanks\" and I won't write again.</p>\n</div>",
-"mailFormat": "html"
+"toAddress": "parishadmin@stmarks-upland.org",
+"subject": "Re: Question about St Mark's Episcopal Church",
+"content": "Hi there,\n\nBringing this back up in case it got buried. Would a short overview be useful for St Mark's Episcopal Church? A one-word reply is fine.\n\nHarshit",
+"mailFormat": "plaintext"
 }
 }
 ],
 "notes": [
 "hello: PAUSED (2026-12-18: 2 bounces of 50 sent in 14 days). Skipped.",
-"harshit: cap 10 today, 2 first emails, 8 follow-ups. Held below its warm-up level (15) because 1 bounces of 80 sent in 14 days (over 1%).",
+"harshit: cap 10 today, 0 first emails, 10 follow-ups. Held below its warm-up level (15) because 1 bounces of 85 sent in 14 days (over 1%).",
 "3181 website-confirmed churches still waiting after today."
 ]
 }
