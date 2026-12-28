@@ -1228,6 +1228,66 @@
 "date": "2026-12-25",
 "sender": "harshit",
 "message_id": "1798223140741130100"
+},
+"b619798e0eb6": {
+"email": "church@gracelancaster.org",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482314704130300"
+},
+"4d8d9fa85695": {
+"email": "spasdconnect@gmail.com",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482314713108000"
+},
+"0c75a0b02029": {
+"email": "greatercornerstonela@gmail.com",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482314894130300"
+},
+"f4b2c12e1da6": {
+"email": "info@isayarise.com",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482315635119300"
+},
+"f6b4252042ab": {
+"email": "connect@bethelchapeldelano.com",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482317023130100"
+},
+"cffe26231b3a": {
+"email": "office@parksidechurchbakersfield.com",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482339316119300"
+},
+"a4fb432c5e63": {
+"email": "office@sinai.church",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482339906130200"
+},
+"61cdfac3832e": {
+"email": "info@themainstchurch.org",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482339856119300"
+},
+"b6897b4e81de": {
+"email": "info@hopesb.com",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482339422108000"
+},
+"8c53a3836532": {
+"email": "parishadmin@stmarks-upland.org",
+"date": "2026-12-28",
+"sender": "harshit",
+"message_id": "1798482341090130300"
 }
 },
 "replied": {
@@ -1257,68 +1317,7 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {
-"fu:b619798e0eb6": {
-"date": "2026-12-28",
-"to": "church@gracelancaster.org",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:4d8d9fa85695": {
-"date": "2026-12-28",
-"to": "spasdconnect@gmail.com",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:0c75a0b02029": {
-"date": "2026-12-28",
-"to": "greatercornerstonela@gmail.com",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:f4b2c12e1da6": {
-"date": "2026-12-28",
-"to": "info@isayarise.com",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:f6b4252042ab": {
-"date": "2026-12-28",
-"to": "connect@bethelchapeldelano.com",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:cffe26231b3a": {
-"date": "2026-12-28",
-"to": "office@parksidechurchbakersfield.com",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:a4fb432c5e63": {
-"date": "2026-12-28",
-"to": "office@sinai.church",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:61cdfac3832e": {
-"date": "2026-12-28",
-"to": "info@themainstchurch.org",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:b6897b4e81de": {
-"date": "2026-12-28",
-"to": "info@hopesb.com",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-},
-"fu:8c53a3836532": {
-"date": "2026-12-28",
-"to": "parishadmin@stmarks-upland.org",
-"sender": "harshit",
-"at": "2026-12-28T18:24:43+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1413,6 +1412,12 @@
 },
 {
 "date": "2026-12-25",
+"sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-28",
 "sent": 10,
 "failed": 0,
 "unknown": 0
