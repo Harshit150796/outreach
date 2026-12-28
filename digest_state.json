@@ -1652,6 +1652,7 @@
 "team_first:fbb9eee7b89c",
 "team_first:fd6e38390f72",
 "team_fu:08dab9016565",
+"team_fu:0c75a0b02029",
 "team_fu:0e277c9023fd",
 "team_fu:0e395e4ec23c",
 "team_fu:104e7704a6b7",
@@ -1669,9 +1670,11 @@
 "team_fu:4724c07e9f5e",
 "team_fu:4b72c6987c89",
 "team_fu:4c1f60ebd837",
+"team_fu:4d8d9fa85695",
 "team_fu:4db18c5e8940",
 "team_fu:500893979334",
 "team_fu:610f7e1552f4",
+"team_fu:61cdfac3832e",
 "team_fu:65f68e8c10f1",
 "team_fu:6ab93938aefb",
 "team_fu:6d75b9215788",
@@ -1683,17 +1686,22 @@
 "team_fu:7ad25764133c",
 "team_fu:7af615747e0f",
 "team_fu:83f43b2017c5",
+"team_fu:8c53a3836532",
 "team_fu:9de22a06a0fd",
+"team_fu:a4fb432c5e63",
 "team_fu:aa9afd10ee3a",
 "team_fu:ae0a2af9530b",
 "team_fu:b209e126e721",
 "team_fu:b346db823e9b",
+"team_fu:b619798e0eb6",
+"team_fu:b6897b4e81de",
 "team_fu:bcbaf4611ba3",
 "team_fu:bdd99d2518c9",
 "team_fu:c08875936c6c",
 "team_fu:c43823c946de",
 "team_fu:c5e21f8cde4a",
 "team_fu:ce0f92fda16f",
+"team_fu:cffe26231b3a",
 "team_fu:d336fc454c9d",
 "team_fu:db4a43ab8fb3",
 "team_fu:dc6a7117f355",
@@ -1705,6 +1713,8 @@
 "team_fu:e47cc45a4943",
 "team_fu:ee9c2f747c67",
 "team_fu:f0a65c4391c4",
+"team_fu:f4b2c12e1da6",
+"team_fu:f6b4252042ab",
 "team_fu:fbb9eee7b89c",
 "team_fu:fd6e38390f72"
 ],
@@ -1933,6 +1943,11 @@
 "date": "2026-12-25",
 "churches": 10,
 "resend_id": "01a2ae74-3d9c-7f30-ba32-bd26b45e0a32"
+},
+{
+"date": "2026-12-28",
+"churches": 10,
+"resend_id": "01a2bde7-0ec9-7b90-a37f-8c0bc689f52d"
 }
 ]
 }
