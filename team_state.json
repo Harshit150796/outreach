@@ -1288,6 +1288,96 @@
 "date": "2026-12-28",
 "sender": "harshit",
 "message_id": "1798482341090130300"
+},
+"33aedabb911a": {
+"email": "solidrockbaptistchurch.la@gmail.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568717869119300"
+},
+"188e88d11968": {
+"email": "pastortonyvartanian@gmail.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568717760130100"
+},
+"ed4ba4a47e3d": {
+"email": "info@kermanbaptist.org",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568717813130300"
+},
+"c3bebec390b7": {
+"email": "info@fsbccoalinga.org",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568717785108000"
+},
+"34186e2054d5": {
+"email": "hinkleybiblechurch@yahoo.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568719208130200"
+},
+"610971ce1646": {
+"email": "info@livinghopeopc.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568740245130300"
+},
+"e50539a76b5c": {
+"email": "contact@fulloffaith.org",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568740326130100"
+},
+"9c7d173ff111": {
+"email": "info@stmaryschurchla.org",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568740232130300"
+},
+"ddd63cda9aec": {
+"email": "connect@echolb.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568740305108000"
+},
+"7bfeea39cf41": {
+"email": "aumc.ca@gmail.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568742450130200"
+},
+"2f9bfab30801": {
+"email": "ccbendizion@gmail.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568763610108000"
+},
+"7778bebd7079": {
+"email": "hello@nlnc.org",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568764135130300"
+},
+"208980c68fe3": {
+"email": "info@reconcilela.church",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568764423119300"
+},
+"2f394b23fd97": {
+"email": "connect.atmos@gmail.com",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568763570130100"
+},
+"9d7698f10380": {
+"email": "info@gracecollectivechurch.org",
+"date": "2026-12-29",
+"sender": "harshit",
+"message_id": "1798568766074119300"
 }
 },
 "replied": {
@@ -1317,98 +1407,7 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {
-"fu:33aedabb911a": {
-"date": "2026-12-29",
-"to": "solidrockbaptistchurch.la@gmail.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:188e88d11968": {
-"date": "2026-12-29",
-"to": "pastortonyvartanian@gmail.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:ed4ba4a47e3d": {
-"date": "2026-12-29",
-"to": "info@kermanbaptist.org",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:c3bebec390b7": {
-"date": "2026-12-29",
-"to": "info@fsbccoalinga.org",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:34186e2054d5": {
-"date": "2026-12-29",
-"to": "hinkleybiblechurch@yahoo.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:610971ce1646": {
-"date": "2026-12-29",
-"to": "info@livinghopeopc.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:e50539a76b5c": {
-"date": "2026-12-29",
-"to": "contact@fulloffaith.org",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:9c7d173ff111": {
-"date": "2026-12-29",
-"to": "info@stmaryschurchla.org",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:ddd63cda9aec": {
-"date": "2026-12-29",
-"to": "connect@echolb.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:7bfeea39cf41": {
-"date": "2026-12-29",
-"to": "aumc.ca@gmail.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:2f9bfab30801": {
-"date": "2026-12-29",
-"to": "ccbendizion@gmail.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:7778bebd7079": {
-"date": "2026-12-29",
-"to": "hello@nlnc.org",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:208980c68fe3": {
-"date": "2026-12-29",
-"to": "info@reconcilela.church",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:2f394b23fd97": {
-"date": "2026-12-29",
-"to": "connect.atmos@gmail.com",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-},
-"fu:9d7698f10380": {
-"date": "2026-12-29",
-"to": "info@gracecollectivechurch.org",
-"sender": "harshit",
-"at": "2026-12-29T18:24:49+00:00"
-}
-},
+"pending": {},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1510,6 +1509,12 @@
 {
 "date": "2026-12-28",
 "sent": 10,
+"failed": 0,
+"unknown": 0
+},
+{
+"date": "2026-12-29",
+"sent": 15,
 "failed": 0,
 "unknown": 0
 }
