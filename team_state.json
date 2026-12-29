@@ -1317,7 +1317,98 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {},
+"pending": {
+"fu:33aedabb911a": {
+"date": "2026-12-29",
+"to": "solidrockbaptistchurch.la@gmail.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:188e88d11968": {
+"date": "2026-12-29",
+"to": "pastortonyvartanian@gmail.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:ed4ba4a47e3d": {
+"date": "2026-12-29",
+"to": "info@kermanbaptist.org",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:c3bebec390b7": {
+"date": "2026-12-29",
+"to": "info@fsbccoalinga.org",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:34186e2054d5": {
+"date": "2026-12-29",
+"to": "hinkleybiblechurch@yahoo.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:610971ce1646": {
+"date": "2026-12-29",
+"to": "info@livinghopeopc.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:e50539a76b5c": {
+"date": "2026-12-29",
+"to": "contact@fulloffaith.org",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:9c7d173ff111": {
+"date": "2026-12-29",
+"to": "info@stmaryschurchla.org",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:ddd63cda9aec": {
+"date": "2026-12-29",
+"to": "connect@echolb.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:7bfeea39cf41": {
+"date": "2026-12-29",
+"to": "aumc.ca@gmail.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:2f9bfab30801": {
+"date": "2026-12-29",
+"to": "ccbendizion@gmail.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:7778bebd7079": {
+"date": "2026-12-29",
+"to": "hello@nlnc.org",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:208980c68fe3": {
+"date": "2026-12-29",
+"to": "info@reconcilela.church",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:2f394b23fd97": {
+"date": "2026-12-29",
+"to": "connect.atmos@gmail.com",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+},
+"fu:9d7698f10380": {
+"date": "2026-12-29",
+"to": "info@gracecollectivechurch.org",
+"sender": "harshit",
+"at": "2026-12-29T18:24:49+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1424,8 +1515,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-28",
-"hello": "2026-12-28"
+"harshit": "2026-12-29",
+"hello": "2026-12-29"
 },
 "placement": [
 {
