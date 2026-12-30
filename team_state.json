@@ -1407,7 +1407,128 @@
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com"
 ],
-"pending": {},
+"pending": {
+"first:1276eef5f0ca": {
+"date": "2026-12-30",
+"to": "admin@fathershouseafc.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:089f84a3691f": {
+"date": "2026-12-30",
+"to": "info@oronaz.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:6acf7eeecd0d": {
+"date": "2026-12-30",
+"to": "churchoffice@gwbrawley.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:9b3746779f58": {
+"date": "2026-12-30",
+"to": "homelessofamericausa@gmail.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:35b23512202f": {
+"date": "2026-12-30",
+"to": "info@ccperrisvalley.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:88f8b23ce674": {
+"date": "2026-12-30",
+"to": "dinubacoc@gmail.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:2e6b525a5548": {
+"date": "2026-12-30",
+"to": "info@skylinechurch.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:e9e357babb41": {
+"date": "2026-12-30",
+"to": "info@maranatha-la.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:70861c825857": {
+"date": "2026-12-30",
+"to": "info@stmarks-sf.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:9c371b17adee": {
+"date": "2026-12-30",
+"to": "info@davisaog.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:242cda5bbfe6": {
+"date": "2026-12-30",
+"to": "info@emmanuelbaptistchurchofstockton.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:88187232f339": {
+"date": "2026-12-30",
+"to": "cornerstoneoffice12@gmail.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:7949fb142479": {
+"date": "2026-12-30",
+"to": "pastor@belmontheightsumc.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:c4b5025468ea": {
+"date": "2026-12-30",
+"to": "tabernaculojerusalemsj@gmail.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:e49a88009a6c": {
+"date": "2026-12-30",
+"to": "info@thehope.cc",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:cad6866241ee": {
+"date": "2026-12-30",
+"to": "hcccorning@gmail.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:c16679d8ca19": {
+"date": "2026-12-30",
+"to": "connect@startingpointchurch.us",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:a8df51f16b05": {
+"date": "2026-12-30",
+"to": "64thstreetchurchofchrist@gmail.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:5ba2bf923415": {
+"date": "2026-12-30",
+"to": "info@cochristmetro.com",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+},
+"first:6329a1bd074c": {
+"date": "2026-12-30",
+"to": "office@sonoma-ave.org",
+"sender": "harshit",
+"at": "2026-12-30T18:25:02+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1520,8 +1641,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-29",
-"hello": "2026-12-29"
+"harshit": "2026-12-30",
+"hello": "2026-12-30"
 },
 "placement": [
 {
