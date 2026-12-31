@@ -1566,7 +1566,8 @@
 "hello@southbaycommunitychurch.com": "2026-12-18",
 "hello@connectionpointchurch.faith": "2026-12-18",
 "info@everynationcitychurch.com": "2026-12-22",
-"millerm@greenvalley.church": "2026-12-25"
+"millerm@greenvalley.church": "2026-12-25",
+"hcccorning@gmail.com": "2026-12-31"
 },
 "bounced": {
 "connect@mybeacon.church": {
@@ -1585,9 +1586,131 @@
 "suppressed": [
 "secretarybeaumontsda@gmail.com",
 "hello@connectionpointchurch.faith",
-"info@everynationcitychurch.com"
+"info@everynationcitychurch.com",
+"hcccorning@gmail.com"
 ],
-"pending": {},
+"pending": {
+"first:67bb6ba5fccb": {
+"date": "2026-12-31",
+"to": "info@standrewpcusa.org",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:73993294e8c9": {
+"date": "2026-12-31",
+"to": "pattersonfederatedchurch@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:0bc7b97ea634": {
+"date": "2026-12-31",
+"to": "cosechafinalintl@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:65d9361a292a": {
+"date": "2026-12-31",
+"to": "info@crcna.org",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:00ed3b9c45f5": {
+"date": "2026-12-31",
+"to": "cvpresoffice@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:4b220a29f9ed": {
+"date": "2026-12-31",
+"to": "cogbctracy@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:c626333bf8c8": {
+"date": "2026-12-31",
+"to": "thai_outreach@hotmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:81f08e61f777": {
+"date": "2026-12-31",
+"to": "info@exeterchurchofchrist.org",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:b636b0e635c8": {
+"date": "2026-12-31",
+"to": "info@hopecca.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:cfb6731afd90": {
+"date": "2026-12-31",
+"to": "hello@charismissionchurch.org",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:01f30d60d43c": {
+"date": "2026-12-31",
+"to": "victoryoutreachmerced@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:888941a992af": {
+"date": "2026-12-31",
+"to": "info@myrockofsalvation.org",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:e74746528119": {
+"date": "2026-12-31",
+"to": "office@alcburbank.org",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:20266b161068": {
+"date": "2026-12-31",
+"to": "office@seawardavenue.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:38bb8e2949a7": {
+"date": "2026-12-31",
+"to": "info@citychurchbp.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:c6fe211af45a": {
+"date": "2026-12-31",
+"to": "gloriadeifontana@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:f4aa18cc59af": {
+"date": "2026-12-31",
+"to": "lakehillsoffice@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:0634e185b351": {
+"date": "2026-12-31",
+"to": "info@visaliacrc.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:9c41b6b9714f": {
+"date": "2026-12-31",
+"to": "info@lakesidechurch.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+},
+"first:a5520ce03017": {
+"date": "2026-12-31",
+"to": "gbc2781@gmail.com",
+"sender": "harshit",
+"at": "2026-12-31T18:24:40+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1706,8 +1829,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-30",
-"hello": "2026-12-30"
+"harshit": "2026-12-31",
+"hello": "2026-12-31"
 },
 "placement": [
 {
