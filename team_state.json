@@ -1747,7 +1747,8 @@
 "hello@connectionpointchurch.faith": "2026-12-18",
 "info@everynationcitychurch.com": "2026-12-22",
 "millerm@greenvalley.church": "2026-12-25",
-"hcccorning@gmail.com": "2026-12-31"
+"hcccorning@gmail.com": "2026-12-31",
+"cvpresoffice@gmail.com": "2027-01-01"
 },
 "bounced": {
 "connect@mybeacon.church": {
@@ -1767,9 +1768,131 @@
 "secretarybeaumontsda@gmail.com",
 "hello@connectionpointchurch.faith",
 "info@everynationcitychurch.com",
-"hcccorning@gmail.com"
+"hcccorning@gmail.com",
+"cvpresoffice@gmail.com"
 ],
-"pending": {},
+"pending": {
+"first:5d54440b4826": {
+"date": "2027-01-01",
+"to": "pointreyeschurch@gmail.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:b46f2cae0670": {
+"date": "2027-01-01",
+"to": "info@stritacatholicchurch.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:9ada2f3bb87f": {
+"date": "2027-01-01",
+"to": "info@elcajonsdachurch.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:6603750f361a": {
+"date": "2027-01-01",
+"to": "info@nlmc.org",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:ccef038824dd": {
+"date": "2027-01-01",
+"to": "elimfontanaoasisdeamor.7@gmail.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:f202f7a2bb9d": {
+"date": "2027-01-01",
+"to": "losangelesbaptistchurch@live.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:75aae5973eb1": {
+"date": "2027-01-01",
+"to": "info@citychurchca.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:74608f2b6278": {
+"date": "2027-01-01",
+"to": "info@limitlessministries.net",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:b948647391ad": {
+"date": "2027-01-01",
+"to": "woodbridgecommunitychurch01@gmail.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:f0f82963c667": {
+"date": "2027-01-01",
+"to": "hello@slocity.church",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:df699ec7e557": {
+"date": "2027-01-01",
+"to": "info@svchurch.org",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:6e4b70c935f0": {
+"date": "2027-01-01",
+"to": "pastorsharon@reflectionmcc.org",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:24d41bae1587": {
+"date": "2027-01-01",
+"to": "info@activateme.tv",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:578aedca5017": {
+"date": "2027-01-01",
+"to": "nanoomchristianfellowship1927@gmail.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:23718bb1b9da": {
+"date": "2027-01-01",
+"to": "teresacarm1913@gmail.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:e31c230b5239": {
+"date": "2027-01-01",
+"to": "churchoffice@arknaz.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:7342356ef828": {
+"date": "2027-01-01",
+"to": "info@stjamesfresno.org",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:d60cb7611317": {
+"date": "2027-01-01",
+"to": "info@oceansideurc.org",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:b2b28281dbfb": {
+"date": "2027-01-01",
+"to": "office@holycrosssantacruz.com",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+},
+"first:5e74e2dc574a": {
+"date": "2027-01-01",
+"to": "info@westpres-sj.org",
+"sender": "harshit",
+"at": "2027-01-01T18:24:31+00:00"
+}
+},
 "paused": {
 "hello": "2026-12-18: 2 bounces of 50 sent in 14 days"
 },
@@ -1894,8 +2017,8 @@
 }
 ],
 "last_inbox": {
-"harshit": "2026-12-31",
-"hello": "2026-12-31"
+"harshit": "2027-01-01",
+"hello": "2027-01-01"
 },
 "placement": [
 {
